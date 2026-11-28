@@ -1,7 +1,7 @@
 # Siphon Files — Episode 005: Twenty-Eight Hours
 
 **Case:** The crypto crash of 10 Oct 2025 (more than $19B of positions liquidated in 24 hours, CoinGlass) and the Hyperliquid account that deposited $80M about 28 hours before the US tariff post, then withdrew about $150M the same night. Second thread: the Binance collateral-pricing failure during the crash.
-**Draft:** v1.2 · 28 Nov 2026 · target length 10:00–11:00 (hard limit 11:00)
+**Draft:** v1.1 · 28 Nov 2026 · target length 10:00–11:00 (hard limit 11:00)
 **Publish:** Monday 21 Dec 2026, 18:00 (Romania)
 **Information cut-off:** 28 Nov 2026. Lines marked ⏱ say so on air ("as of the date this video was made").
 
@@ -141,8 +141,6 @@ Editorial rules for this episode: the trader's identity is never asserted; "insi
 
 **d9** One coin, Cosmos, briefly shows a price near zero. [S8]
 
-**d9c** Binance later traced prices like that to old buy orders, left in its system since 2019. [S8]
-
 **d9b** On Hyperliquid, nothing went offline. Its co-founder reported full uptime and zero bad debt. But for the first time in more than two years, the exchange had to close winning positions to cover the losers. [S16]
 
 [MUSIC: fade out before d10]
@@ -154,8 +152,6 @@ Editorial rules for this episode: the trader's identity is never asserted; "insi
 **d12** In twenty-four hours, more than nineteen billion dollars of positions are closed by force. The largest such day on record, by CoinGlass data. [S6]
 
 **d13** About one point six million accounts. [S6]
-
-**d13b** CoinGlass counted over ten billion of it on Hyperliquid. Four point six on Bybit. Two point four on Binance. But centralised exchanges report only part of their liquidations. So treat those as minimums. [S6][S16]
 
 **d14** Hours earlier, one account had been standing on the other side.
 
@@ -171,8 +167,6 @@ Editorial rules for this episode: the trader's identity is never asserted; "insi
 
 **e5** Just under one hundred and fifty million dollars. One hour and forty-two minutes after the post. [S1]
 
-**e5b** By then, on-chain trackers say, almost all of the Ether short and most of the Bitcoin short had been closed. [S5]
-
 **e6** Estimates of the profit run from one hundred and fifty to two hundred million dollars, depending on who counted. [S5][S11]
 
 **THOMAS e7** So who was it?
@@ -182,8 +176,6 @@ Editorial rules for this episode: the trader's identity is never asserted; "insi
 [MUSIC: memory piano, low]
 
 **f1** Within a day, an on-chain researcher known as Eye published an alleged identity. Garrett Jin, a former exchange executive. [S10]
-
-**f1b** The evidence was a trail. An address tied to the trades had sent forty thousand dollars in stablecoins to Jin a month earlier. And name-service records linked the wallets. [S10][S5]
 
 **f2** Jin answered in public. The fund isn't mine, he wrote. It's my clients'. [S9]
 
@@ -209,13 +201,7 @@ Editorial rules for this episode: the trader's identity is never asserted; "insi
 
 **g3** But in its own report, months later, Binance said the two failures did not cause the crash. About three quarters of the liquidations, it said, came before the prices broke. [S8]
 
-**g3b** It gave a cause for each failure. A database that slowed under five to ten times normal traffic. And price indexes that leaned too heavily on its own order books. [S8]
-
 **g4** Rival exchanges dispute that. As of the date this video was made, the argument is still open. ⏱ [S17]
-
-**g4b** The critics have dates too. In January 2026, the head of OKX blamed a Binance promotion that paid twelve percent on U S D e. In July, a former Binance finance chief pointed at the thirty-three minute delay. [S17]
-
-**g4c** And Cathie Wood, who had first called it a software glitch, said in May that Binance did not trigger the crash. [S17]
 
 ## ACT 8 — THE LETTER  (~9:20–10:10)
 
@@ -227,11 +213,7 @@ Editorial rules for this episode: the trader's identity is never asserted; "insi
 
 **h3b** He calls the trade, quote, precisely timed to a nonpublic government decision. [S11]
 
-**h3c** There's a wrinkle. The letter says within minutes. Its own footnote cites an analysis that says thirty hours. The ledger says twenty-eight. [S11][S1]
-
 **h4** The letter names no trader. It accuses Hyperliquid of no wrongdoing. It asks for records by the thirteenth of October. [S11]
-
-**h4b** It asks how users are identified, how suspicious trades are caught, and whether any were referred to the Justice Department or the C F T C. [S11]
 
 **THOMAS h5** As of the date this video was made, there's no public reply. ⏱ [S13]
 
@@ -277,5 +259,5 @@ Editorial rules for this episode: the trader's identity is never asserted; "insi
 - **S14** Ethena / Guy Young (@gdog97_), X, 11–13 Oct 2025
 - **S15** Associated Press / NBC News, 3–4 Nov 2026: Democrats win control of the House and Senate
 - **S16** Jeff Yan (@chameleon_jeff), X, 11 Oct 2025 (100% uptime, zero bad debt, first cross-margin ADL in more than 2 years) and 13 Oct 2025 (every order, trade and liquidation happens on-chain); `evidence/ep005/x07, x11`
-- **S17** Star Xu (OKX), public statements of 31 Jan 2026 and later; Wei Zhou (former Binance CFO), July 2026; Cathie Wood (ARK), January and 7 May 2026; Binance's position in S8
+- **S17** Star Xu (OKX), public statements 31 Jan 2026 and later; Binance's reply in S8
 - **S18** China Ministry of Commerce, announcements No. 61 and 62 of 9 Oct 2025 (rare-earth export controls); English translation: CSET, Georgetown, https://cset.georgetown.edu/publication/mofcom-notice-2025-61/
