@@ -1,0 +1,23 @@
+[
+  {
+    "outfit": "navy_shirt_cardigan",
+    "prompt_sentence": "He wears only a plain dark navy cotton shirt with the collar open, under a plain charcoal-grey fine-knit cardigan, completely unadorned smooth fabric.",
+    "seed": 596067,
+    "seconds": 9.2,
+    "file": "presenter/outfits/ep005/portrait_navy_shirt_cardigan_896x1152.png"
+  },
+  {
+    "outfit": "navy_shirt",
+    "prompt_sentence": "He wears only a plain dark navy cotton shirt with a soft collar, top button open, completely unadorned smooth fabric.",
+    "seed": 596067,
+    "seconds": 5.9,
+    "file": "presenter/outfits/ep005/portrait_navy_shirt_896x1152.png"
+  },
+  {
+    "outfit": "ink_polo_knit",
+    "prompt_sentence": "He wears only a plain ink-blue long-sleeved knitted polo shirt with a soft collar, fine smooth knit, completely unadorned fabric.",
+    "seed": 596067,
+    "seconds": 5.9,
+    "file": "presenter/outfits/ep005/portrait_ink_polo_knit_896x1152.png"
+  }
+]
