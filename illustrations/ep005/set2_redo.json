@@ -1,0 +1,45 @@
+{
+ "style": " Cinematic 3D render for a premium investigative documentary, stylized realism with clean matte materials, low-key lighting with deep blue-black and charcoal shadows, a single warm copper-orange key light as the only strong accent, falling on the main subject only, soft volumetric haze, shallow depth of field, 35mm lens, clearly separated foreground, midground and background layers, calm restrained mood, fine film grain. No text, no letters, no numbers, no logos, no brand marks, no flags.",
+ "images": [
+  {
+   "id": "a3_glass_server_hall",
+   "seed": 5607,
+   "prompt": "A server hall with walls made of clear glass, rows of racks fully visible inside, and two human figures inside seen only from behind as dark blurred silhouettes facing away, copper light glowing from within the racks."
+  },
+  {
+   "id": "b2_resin_tokens",
+   "seed": 5613,
+   "prompt": "Two smooth featureless metal discs with perfectly plain flat faces, one silver and one dark bronze, each sealed inside a clear resin cube, side by side on a black surface, copper light through the resin."
+  },
+  {
+   "id": "c5_stopwatch_hand",
+   "seed": 5621,
+   "prompt": "Extreme close-up of a hand holding a mechanical stopwatch whose white dial has only thin evenly spaced tick marks around the edge and one thin black hand, thumb resting on the crown button, copper light on the steel case."
+  },
+  {
+   "id": "d9_drained_pool",
+   "seed": 5629,
+   "prompt": "A single small plain smooth coin lying on the dry cracked concrete floor of a large empty basin with bare concrete walls, seen from above at an angle, a narrow beam of copper light on the coin."
+  },
+  {
+   "id": "f1_pinboard",
+   "seed": 5635,
+   "prompt": "An investigation pinboard on a dark wall covered in blank white index cards connected by taut dark red strings, nobody in the room, a magnifying glass lying on the desk below, copper desk lamp light across the cards."
+  },
+  {
+   "id": "f8_newspapers",
+   "seed": 5639,
+   "prompt": "A tied stack of folded plain grey newsprint bundles with completely blank pages on a wet doorstep at dawn, an empty street behind, copper light from a streetlamp."
+  },
+  {
+   "id": "g2_night_repair",
+   "seed": 5641,
+   "prompt": "A technician in dark overalls and a cap seen strictly from behind, kneeling at an open electrical cabinet at night, the back of the head and shoulders only, tools on the floor, a copper work lamp beside the cabinet."
+  },
+  {
+   "id": "g3_report_binder",
+   "seed": 5642,
+   "prompt": "A very thick closed hardcover report with a plain dark cover and hundreds of pages, lying alone on a long empty boardroom table, a row of empty chairs behind, copper light from a single pendant lamp."
+  }
+ ]
+}
