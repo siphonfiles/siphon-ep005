@@ -33,4 +33,4 @@ jobs:
           git fetch --depth 1 origin renders || true
           if git rev-parse --verify -q origin/renders; then git switch -c renders origin/renders; else git switch --orphan renders; fi
           D="illustrations/run-${GITHUB_RUN_NUMBER}"; mkdir -p "$D" && cp /tmp/pub/* "$D/"
-          git add illustrations && git commit -m "illustrations ${GITHUB_RUN_NUMBER}" && git push origin renders
+          git add illustrations && git commit -m "illustrations ${GITHUB_RUN_NUMBER}" && (git push origin renders || (git pull --rebase origin renders && git push origin renders))
