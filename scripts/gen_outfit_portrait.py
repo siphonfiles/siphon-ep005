@@ -1,4 +1,4 @@
-"""Thomas in a new outfit (ep. 004): the ep. 001 portrait recipe (Z-Image-Turbo, seed 596067, 896x1152,
+"""Thomas in a new outfit (per episode): the ep. 001 portrait recipe (Z-Image-Turbo, seed 596067, 896x1152,
 8 steps, time shift 3), same prompt word for word except the clothing sentence. One image per outfit.
 Usage: python scripts/gen_outfit_portrait.py <out_dir>"""
 import json, os, shutil, sys, time
@@ -15,10 +15,10 @@ BASE = ("Photorealistic studio portrait photograph of a man in his late thirties
 ORIGINAL = "He wears a plain dark charcoal crew-neck sweater, no pattern, no logo."
 # Proprietarul (01:01): no accessories, no labels on the clothes. Described positively (Z-Image: negations
 # activate the negated concept): bare plain fabric, nothing worn but the garment.
-OUTFITS = {  # ep. 004 (Ledger implant): dark burgundy crew-neck (CLAUDE.md section 0), three shades/knits
-    "burgundy_crewneck": "He wears only a plain dark burgundy crew-neck sweater in fine knit wool, completely unadorned smooth fabric.",
-    "wine_merino": "He wears only a plain deep wine-red merino crew-neck sweater, fine smooth knit, completely unadorned fabric.",
-    "oxblood_cotton": "He wears only a plain oxblood-red cotton crew-neck sweater with a soft ribbed collar, completely unadorned fabric.",
+OUTFITS = {  # ep. 005 (10/10 crash): navy shirt + charcoal cardigan (CLAUDE.md section 0), three variants
+    "navy_shirt_cardigan": "He wears only a plain dark navy cotton shirt with the collar open, under a plain charcoal-grey fine-knit cardigan, completely unadorned smooth fabric.",
+    "navy_shirt": "He wears only a plain dark navy cotton shirt with a soft collar, top button open, completely unadorned smooth fabric.",
+    "ink_polo_knit": "He wears only a plain ink-blue long-sleeved knitted polo shirt with a soft collar, fine smooth knit, completely unadorned fabric.",
 }
 assert ORIGINAL in BASE.replace("{OUTFIT}", ORIGINAL)
 z = Client("Tongyi-MAI/Z-Image-Turbo", token=os.environ["HF_TOKEN"])
