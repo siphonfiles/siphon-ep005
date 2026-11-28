@@ -13,6 +13,7 @@ Capturi făcute pe 28 nov 2026, ~11:10–11:20 ora României, din Chrome (cont X
 | x07 | Jeff Yan (Hyperliquid), 11–13 oct 2025: lichidări on-chain vs. raportarea burselor centralizate | x.com/chameleon_jeff |
 | x08 | Guy Young (Ethena), 12–13 oct 2025, despre USDe ca garanție | x.com/gdog97_ |
 | x09 | CZ, 14 oct 2025 (airdrop „Reload” 45 mil. $, tranșa 1/4) | x.com/cz_binance |
+| x11 | Jeff Yan, 11 oct 2025: „100% uptime with zero bad debt… first cross-margin ADL in more than 2 years” | x.com/chameleon_jeff |
 | x10 | Căutare pe contul Hyperliquid după Oversight/Comer/Congress din 28 sep 2026: niciun răspuns public | x.com/HyperliquidX |
 | w01 | Exploratorul Hyperliquid, adresa 0xb317…83ae | app.hyperliquid.xyz/explorer |
 | w02 | Trump, Truth Social, 10 oct 2025, 14:57 UTC | truthsocial.com/@realDonaldTrump/posts/115350455734003647 |
