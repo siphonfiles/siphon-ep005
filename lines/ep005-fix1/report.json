@@ -1,0 +1,62 @@
+[
+  {
+    "id": "a8_s2",
+    "audio_s": 3.3,
+    "gen_s": 2.5
+  },
+  {
+    "id": "a8_s3",
+    "audio_s": 3.5,
+    "gen_s": 2.6
+  },
+  {
+    "id": "a8_s4",
+    "audio_s": 3.1,
+    "gen_s": 2.2
+  },
+  {
+    "id": "a8_of",
+    "audio_s": 3.3,
+    "gen_s": 2.3
+  },
+  {
+    "id": "b10_Etheena_s2",
+    "audio_s": 7.3,
+    "gen_s": 4.8
+  },
+  {
+    "id": "b10_Etheena_s3",
+    "audio_s": 7.1,
+    "gen_s": 4.5
+  },
+  {
+    "id": "b10_Ehtheena_s2",
+    "audio_s": 7.2,
+    "gen_s": 4.7
+  },
+  {
+    "id": "b10_Ethena_s3",
+    "audio_s": 7.0,
+    "gen_s": 4.6
+  },
+  {
+    "id": "d6_v8_s2",
+    "audio_s": 6.9,
+    "gen_s": 4.6
+  },
+  {
+    "id": "d6_v9_s3",
+    "audio_s": 6.5,
+    "gen_s": 4.2
+  },
+  {
+    "id": "d6_v10_s2",
+    "audio_s": 6.7,
+    "gen_s": 4.3
+  },
+  {
+    "id": "d6_v11_s3",
+    "audio_s": 6.5,
+    "gen_s": 4.5
+  }
+]
