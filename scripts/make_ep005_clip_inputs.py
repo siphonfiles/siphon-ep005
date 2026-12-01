@@ -51,7 +51,7 @@ def main(vdir):
         job = dict(name=name + "_720p", image="presenter/reference/thomas_ref_ep005_1920x1080.png",
                    audio=os.path.relpath(wav, ROOT), line=" ".join(lines[i] for i in ids), prompt=PROMPT,
                    resolution="720p", seed=42, vocal_mode="Clean speech (fast)", acceleration="DBCache faster",
-                   note="ep. 005, burgundy sweater; 720p only (rule 18d)")
+                   note="ep. 005, navy shirt + charcoal cardigan; 720p only (rule 18d)")
         json.dump(job, open(os.path.join(out, name + ".json"), "w"), indent=1)
         plan.append(dict(name=name + "_720p", first=ids[0], last=ids[-1], lead=LEAD,
                          camera=CAMERA.get(cid, "M"), tail=0.35))
