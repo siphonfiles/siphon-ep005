@@ -1,0 +1,132 @@
+{
+ "clips": [
+  {
+   "name": "thomas_e5_i1_720p",
+   "first": "i1",
+   "last": "i1",
+   "lead": 0.3,
+   "camera": "M",
+   "tail": 0.35
+  },
+  {
+   "name": "thomas_e5_i2_720p",
+   "first": "i2",
+   "last": "i2",
+   "lead": 0.3,
+   "camera": "C",
+   "tail": 0.35
+  },
+  {
+   "name": "thomas_e5_i3_720p",
+   "first": "i3",
+   "last": "i3",
+   "lead": 0.3,
+   "camera": "M",
+   "tail": 0.35
+  },
+  {
+   "name": "thomas_e5_a9_720p",
+   "first": "a9",
+   "last": "a9",
+   "lead": 0.3,
+   "camera": "M",
+   "tail": 0.35
+  },
+  {
+   "name": "thomas_e5_a10_720p",
+   "first": "a10",
+   "last": "a10",
+   "lead": 0.3,
+   "camera": "C",
+   "tail": 0.35
+  },
+  {
+   "name": "thomas_e5_b8_720p",
+   "first": "b8",
+   "last": "b8",
+   "lead": 0.3,
+   "camera": "M",
+   "tail": 0.35
+  },
+  {
+   "name": "thomas_e5_b9_720p",
+   "first": "b9",
+   "last": "b9",
+   "lead": 0.3,
+   "camera": "C",
+   "tail": 0.35
+  },
+  {
+   "name": "thomas_e5_c9_720p",
+   "first": "c9",
+   "last": "c9",
+   "lead": 0.3,
+   "camera": "M",
+   "tail": 0.35
+  },
+  {
+   "name": "thomas_e5_d10_720p",
+   "first": "d10",
+   "last": "d10",
+   "lead": 0.3,
+   "camera": "M",
+   "tail": 0.35
+  },
+  {
+   "name": "thomas_e5_d11_720p",
+   "first": "d11",
+   "last": "d11",
+   "lead": 0.3,
+   "camera": "C",
+   "tail": 0.35
+  },
+  {
+   "name": "thomas_e5_e7_720p",
+   "first": "e7",
+   "last": "e7",
+   "lead": 0.3,
+   "camera": "M",
+   "tail": 0.35
+  },
+  {
+   "name": "thomas_e5_f7_720p",
+   "first": "f7",
+   "last": "f7",
+   "lead": 0.3,
+   "camera": "M",
+   "tail": 0.35
+  },
+  {
+   "name": "thomas_e5_h5_720p",
+   "first": "h5",
+   "last": "h5",
+   "lead": 0.3,
+   "camera": "M",
+   "tail": 0.35
+  },
+  {
+   "name": "thomas_e5_h7_720p",
+   "first": "h7",
+   "last": "h7",
+   "lead": 0.3,
+   "camera": "C",
+   "tail": 0.35
+  },
+  {
+   "name": "thomas_e5_k6_720p",
+   "first": "k6",
+   "last": "k6",
+   "lead": 0.3,
+   "camera": "M",
+   "tail": 0.35
+  },
+  {
+   "name": "thomas_e5_k7_720p",
+   "first": "k7",
+   "last": "k7",
+   "lead": 0.3,
+   "camera": "C",
+   "tail": 0.35
+  }
+ ]
+}
