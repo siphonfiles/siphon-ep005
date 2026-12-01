@@ -78,6 +78,21 @@ elif THEME == "ep004":
     MONO = os.environ.get("SIPHON_MONO", "IBM Plex Mono")
     SERIF = os.environ.get("SIPHON_SERIF", "EB Garamond")
 
+# SIPHON_THEME=ep005 (10/10 crash, "the order book"): blue-black background, copper accent (sodium lamp),
+# red only for liquidations; backdrop: an order-book ladder whose rows thin out, faint price candles falling
+# and a slow clock tick in a corner. Barlow Condensed (OFL, downloaded in the workflow) / Noto Sans Mono / Source
+# Serif 4 (OFL, downloaded) with Lato / Lora as fallbacks.
+elif THEME == "ep005":
+    BG = (0x0E / 255, 0x13 / 255, 0x18 / 255)
+    AMBER = (0xE0 / 255, 0x7A / 255, 0x3F / 255)
+    INK = (0xEE / 255, 0xEA / 255, 0xE4 / 255)
+    GREY = (0x84 / 255, 0x8D / 255, 0x96 / 255)
+    DIM = (0x1F / 255, 0x27 / 255, 0x2F / 255)
+    RED = (0xF0 / 255, 0x46 / 255, 0x4B / 255)
+    HEAD = os.environ.get("SIPHON_HEAD", "Barlow Condensed")
+    MONO = os.environ.get("SIPHON_MONO", "Noto Sans Mono")
+    SERIF = os.environ.get("SIPHON_SERIF", "Source Serif 4")
+
 
 # --- easing ------------------------------------------------------------------
 def clamp(x, a=0.0, b=1.0):
@@ -371,6 +386,53 @@ def backdrop_signal(ctx, t):
     ctx.restore()
 
 
+def backdrop_book(ctx, t):
+    """ep005 backdrop: an order-book ladder on the right whose rows thin out over time, faint price candles
+    sliding left and falling, and a small clock hand ticking in the lower left."""
+    import random as _r
+    ctx.save()
+    rnd = _r.Random(5)
+    x0, rows = W - 330, 34
+    for i in range(rows):
+        y = 70 + i * 28
+        w0 = rnd.uniform(40, 240)
+        k = 0.55 + 0.45 * math.cos(t / 9.0 + i * 0.7)
+        w = w0 * (0.35 + 0.65 * k)
+        col = AMBER if i < rows // 2 else (0.55, 0.62, 0.70)
+        ctx.set_source_rgba(col[0], col[1], col[2], 0.045)
+        ctx.rectangle(x0 + 250 - w, y, w, 18)
+        ctx.fill()
+    step = 46
+    off = (t * 9.0) % step
+    rnd = _r.Random(11)
+    y = 520.0
+    for i in range(int(W / step) + 2):
+        x = W - i * step - off
+        o = y
+        y += rnd.uniform(-22, 30)
+        lo, hi = min(o, y) - rnd.uniform(4, 22), max(o, y) + rnd.uniform(4, 22)
+        col = RED if y > o else AMBER
+        ctx.set_source_rgba(col[0], col[1], col[2], 0.05)
+        ctx.set_line_width(2)
+        ctx.move_to(x, lo)
+        ctx.line_to(x, hi)
+        ctx.stroke()
+        ctx.rectangle(x - 9, min(o, y), 18, max(abs(y - o), 3))
+        ctx.fill()
+        if y > 900:
+            y = 360.0
+    cx, cy, r = 110, H - 110, 34
+    ctx.set_source_rgba(AMBER[0], AMBER[1], AMBER[2], 0.10)
+    ctx.set_line_width(2)
+    ctx.arc(cx, cy, r, 0, 2 * math.pi)
+    ctx.stroke()
+    ang = -math.pi / 2 + 2 * math.pi * (int(t) % 60) / 60.0
+    ctx.move_to(cx, cy)
+    ctx.line_to(cx + r * 0.85 * math.cos(ang), cy + r * 0.85 * math.sin(ang))
+    ctx.stroke()
+    ctx.restore()
+
+
 # --- rendering ---------------------------------------------------------------
 _TIMELINE = None
 
@@ -389,6 +451,8 @@ def _render_frame(i):
         backdrop_vault(ctx, t)
     elif THEME == "ep004":
         backdrop_signal(ctx, t)
+    elif THEME == "ep005":
+        backdrop_book(ctx, t)
     for start, end, fn, params in _TIMELINE:
         if start <= t < end:
             ctx.save()

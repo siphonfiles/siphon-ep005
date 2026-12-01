@@ -788,13 +788,13 @@ def flashback(ctx, t, d, title, items=(), source=None):
         source_tag(ctx, source, a)
 
 
-def code_names(ctx, t, d, rows, source=None):
+def code_names(ctx, t, d, rows, source=None, title="MANDIANT DESIGNATIONS"):
     a = fade_io(t, d)
     for i, (code, what) in enumerate(rows):
         q = ease_out(prog(t, 0.2 + i * 0.5, 0.5))
         text(ctx, code, 480, 470 + i * 160, AMBER, a * q, face=MONO, size=96)
         text(ctx, what, 1120, 470 + i * 160, GREY, a * q, face=MONO, size=40, bold=False)
-    text(ctx, "MANDIANT DESIGNATIONS", 480, 330, INK, a, face=MONO, size=32, bold=False, tracking=6)
+    text(ctx, title, 480, 330, INK, a, face=MONO, size=32, bold=False, tracking=6)
     if source:
         source_tag(ctx, source, a)
 
