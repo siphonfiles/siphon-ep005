@@ -1,0 +1,155 @@
+"""Draw content on the blank screens of the ep. 005 illustrations (owner rule: no blank screen).
+
+Each screen: flat content rendered with PIL, warped into the screen quad (perspective), and pasted only where the
+original pixels look like the blank screen (low saturation, close to the screen's own colour), so fingers and
+frames stay on top. The untouched original is kept as <name>_blank.jpg; re-running starts from it.
+Usage: python3 scripts/ep005_screen_content.py
+"""
+import os
+
+import numpy as np
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
+
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+IMG = os.path.join(ROOT, "illustrations", "ep005", "img")
+FB = os.path.join(ROOT, "fonts", "NotoSansMono-Bold.ttf")
+FR = os.path.join(ROOT, "fonts", "NotoSansMono-Regular.ttf")
+COP = (224, 122, 63)
+INK = (232, 236, 240)
+GREY = (140, 150, 160)
+
+
+def f(size, bold=True):
+    return ImageFont.truetype(FB if bold else FR, size)
+
+
+def coeffs(dst, src):
+    """PIL PERSPECTIVE coefficients mapping output (dst quad) back to input (src rectangle)."""
+    A, b = [], []
+    for (x, y), (u, v) in zip(dst, src):
+        A.append([x, y, 1, 0, 0, 0, -u * x, -u * y]); b.append(u)
+        A.append([0, 0, 0, x, y, 1, -v * x, -v * y]); b.append(v)
+    return np.linalg.solve(np.array(A, float), np.array(b, float)).tolist()
+
+
+def lock_screen(w, h):
+    im = Image.new("RGB", (w, h), (18, 24, 34)); d = ImageDraw.Draw(im)
+    d.text((w / 2, h * 0.13), "Fri 10 October", font=f(int(w * 0.07), False), fill=GREY, anchor="mm")
+    d.text((w / 2, h * 0.24), "20:50", font=f(int(w * 0.26)), fill=INK, anchor="mm")
+    y = h * 0.42
+    d.rounded_rectangle((w * 0.06, y, w * 0.94, y + h * 0.13), radius=int(w * 0.05), fill=(44, 52, 64))
+    d.text((w * 0.11, y + h * 0.035), "TRUTH SOCIAL · now", font=f(int(w * 0.05), False), fill=GREY, anchor="lm")
+    d.text((w * 0.11, y + h * 0.085), "New post", font=f(int(w * 0.07)), fill=INK, anchor="lm")
+    d.text((w / 2, h * 0.94), "ILLUSTRATIVE", font=f(int(w * 0.045), False), fill=(90, 98, 108), anchor="mm")
+    return im
+
+
+def lock_landscape(w, h):
+    im = Image.new("RGB", (w, h), (18, 24, 34)); d = ImageDraw.Draw(im)
+    d.text((w * 0.06, h * 0.22), "Fri 10 October", font=f(int(h * 0.09), False), fill=GREY, anchor="lm")
+    d.text((w * 0.06, h * 0.5), "20:50", font=f(int(h * 0.28)), fill=INK, anchor="lm")
+    y = h * 0.34
+    d.rounded_rectangle((w * 0.52, y, w * 0.92, y + h * 0.36), radius=int(h * 0.06), fill=(44, 52, 64))
+    d.text((w * 0.55, y + h * 0.11), "TRUTH SOCIAL · now", font=f(int(h * 0.07), False), fill=GREY, anchor="lm")
+    d.text((w * 0.55, y + h * 0.25), "New post", font=f(int(h * 0.1)), fill=INK, anchor="lm")
+    d.text((w * 0.06, h * 0.88), "ILLUSTRATIVE", font=f(int(h * 0.055), False), fill=(90, 98, 108), anchor="lm")
+    return im
+
+
+def balance_app(w, h):
+    im = Image.new("RGB", (w, h), (14, 18, 24)); d = ImageDraw.Draw(im)
+    d.text((w * 0.08, h * 0.08), "FUTURES ACCOUNT", font=f(int(w * 0.06), False), fill=GREY, anchor="lm")
+    d.text((w * 0.08, h * 0.2), "Balance", font=f(int(w * 0.07), False), fill=GREY, anchor="lm")
+    d.text((w * 0.08, h * 0.3), "0.00", font=f(int(w * 0.22)), fill=(240, 70, 75), anchor="lm")
+    d.text((w * 0.08, h * 0.39), "USDT", font=f(int(w * 0.07)), fill=INK, anchor="lm")
+    for i in range(4):
+        y = h * (0.5 + i * 0.09)
+        d.rounded_rectangle((w * 0.08, y, w * 0.92, y + h * 0.06), radius=8, fill=(30, 36, 46))
+        d.text((w * 0.12, y + h * 0.03), "LIQUIDATED", font=f(int(w * 0.05)), fill=(240, 70, 75), anchor="lm")
+    d.text((w / 2, h * 0.95), "ILLUSTRATIVE", font=f(int(w * 0.045), False), fill=(90, 98, 108), anchor="mm")
+    return im
+
+
+def connect_page(w, h):
+    im = Image.new("RGB", (w, h), (16, 20, 28)); d = ImageDraw.Draw(im)
+    d.rectangle((0, 0, w, h * 0.08), fill=(26, 32, 42))
+    d.text((w * 0.04, h * 0.04), "TRADE", font=f(int(h * 0.04)), fill=GREY, anchor="lm")
+    d.rounded_rectangle((w * 0.62, h * 0.015, w * 0.96, h * 0.065), radius=10, fill=COP)
+    d.text((w * 0.79, h * 0.04), "0xb317…83ae", font=f(int(h * 0.032)), fill=(20, 16, 12), anchor="mm")
+    d.text((w * 0.5, h * 0.33), "Wallet connected", font=f(int(h * 0.07)), fill=INK, anchor="mm")
+    d.text((w * 0.5, h * 0.44), "No account form. No ID.", font=f(int(h * 0.045), False), fill=GREY, anchor="mm")
+    d.text((w * 0.5, h * 0.9), "ILLUSTRATIVE", font=f(int(h * 0.03), False), fill=(90, 98, 108), anchor="mm")
+    return im
+
+
+def deposit_screen(w, h):
+    im = Image.new("RGB", (w, h), (16, 21, 30)); d = ImageDraw.Draw(im)
+    d.text((w * 0.06, h * 0.12), "ACCOUNT 0xb317…83ae", font=f(int(h * 0.055), False), fill=GREY, anchor="lm")
+    d.text((w * 0.06, h * 0.3), "DEPOSIT", font=f(int(h * 0.07)), fill=COP, anchor="lm")
+    d.text((w * 0.06, h * 0.5), "+$80,000,000", font=f(int(h * 0.16)), fill=INK, anchor="lm")
+    d.text((w * 0.06, h * 0.68), "9 OCT 2025 · 16:39 UTC", font=f(int(h * 0.06), False), fill=GREY, anchor="lm")
+    d.text((w * 0.94, h * 0.9), "ILLUSTRATIVE", font=f(int(h * 0.04), False), fill=(90, 98, 108), anchor="rm")
+    return im
+
+
+def lcd(w, h):
+    im = Image.new("RGB", (w, h), (20, 26, 22)); d = ImageDraw.Draw(im)
+    d.text((w * 0.94, h * 0.55), "9,999,999", font=f(int(h * 0.62)), fill=(150, 220, 170), anchor="rm")
+    return im
+
+
+def post_compose(w, h):
+    im = Image.new("RGB", (w, h), (232, 238, 244)); d = ImageDraw.Draw(im)
+    for i in range(5):
+        y = h * (0.15 + i * 0.1)
+        d.rectangle((w * 0.1, y, w * (0.9 if i < 4 else 0.55), y + h * 0.04), fill=(120, 130, 142))
+    d.rounded_rectangle((w * 0.55, h * 0.8, w * 0.9, h * 0.88), radius=6, fill=(40, 60, 90))
+    return im
+
+
+# name: (quad TL,TR,BR,BL in image pixels, content builder, content size)
+SCREENS = {
+    "t1_deposit_desk": ([(492, 226), (1294, 226), (1294, 650), (492, 650)], deposit_screen, (1000, 530), 60, 90, (730, 408, 1050, 448)),
+    "t4_phone_marble": ([(410, 636), (1210, 436), (1530, 544), (680, 800)], lock_landscape, (820, 340)),
+    "d4_phone_sofa": ([(826, 302), (1012, 326), (842, 722), (690, 698)], balance_app, (360, 760)),
+    "a4_wallet_laptop": ([(660, 0), (1920, 0), (1920, 300), (784, 524)], connect_page, (1400, 560)),
+    "e2_counting_machine": ([(612, 398), (940, 368), (956, 444), (632, 482)], lcd, (600, 150)),
+    "f2_reply_typing": ([(928, 466), (972, 458), (1036, 572), (994, 580)], post_compose, (100, 210), 120, 160),
+}
+
+
+def apply(name, quad, build, size, smax=40, dmax=70, clear=None):
+    src = os.path.join(IMG, name + ".jpg")
+    blank = os.path.join(IMG, name + "_blank.jpg")
+    if not os.path.exists(blank):
+        os.rename(src, blank)
+    base = Image.open(blank).convert("RGB")
+    W, H = base.size
+    w, h = size
+    content = build(w, h)
+    warped = content.transform((W, H), Image.PERSPECTIVE, coeffs(quad, [(0, 0), (w, 0), (w, h), (0, h)]),
+                               Image.BICUBIC)
+    poly = Image.new("L", (W, H), 0)
+    ImageDraw.Draw(poly).polygon(quad, fill=255)
+    if clear:  # paint over a bright placeholder mark on the screen before measuring it
+        x0, y0, x1, y1 = clear
+        a = np.array(base); a[y0:y1, x0:x1] = np.median(a[y0 - 30:y0 - 10, x0:x1].reshape(-1, 3), axis=0)
+        base = Image.fromarray(a)
+    arr = np.asarray(base, dtype=np.float32)
+    pm = np.asarray(poly) > 0
+    sat = arr.max(axis=2) - arr.min(axis=2)
+    ref = np.median(arr[pm], axis=0)
+    dist = np.sqrt(((arr - ref) ** 2).sum(axis=2))
+    screen = pm & (sat < smax) & (dist < dmax)
+    m = Image.fromarray((screen * 255).astype(np.uint8)).filter(ImageFilter.MinFilter(3)).filter(ImageFilter.GaussianBlur(1.5))
+    m = np.asarray(m, dtype=np.float32)[..., None] / 255.0 * 0.92
+    # keep the original glass sheen on top: screen-lit content, then a little of the old highlights
+    out = arr * (1 - m) + np.asarray(warped, dtype=np.float32) * m
+    out = out + np.clip(arr - ref, 0, None) * m * 0.35
+    Image.fromarray(np.clip(out, 0, 255).astype(np.uint8)).save(src, quality=93)
+    print(name, f"{screen.sum()} px")
+
+
+if __name__ == "__main__":
+    for n, args in SCREENS.items():
+        apply(n, *args)

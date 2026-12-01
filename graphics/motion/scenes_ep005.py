@@ -819,7 +819,11 @@ def explainer_v(ctx, t, d, name, lines, source=None, v=0):
         y = 470
         for i, (at, ln) in enumerate(lines):
             q = ease_out(prog(t, at, 0.5))
-            _mono(ctx, "✓", 1020, y, a * q, AMBER, 40, track=0)
+            rgba(ctx, AMBER, a * q)     # drawn tick (the mono font has no check-mark glyph)
+            ctx.set_line_width(5)
+            ctx.new_path()
+            ctx.move_to(1020, y - 14); ctx.line_to(1032, y - 2); ctx.line_to(1054, y - 30)
+            ctx.stroke()
             for k, part in enumerate(wrap(ctx, ln, W - 1080 - 160, HEAD, 44, True)):
                 text(ctx, part, 1080, y + k * 56, INK, a * q, size=44)
                 last = k
@@ -876,9 +880,14 @@ def statement_v(ctx, t, d, line, color=INK, v=0):
         sz = _fit(ctx, line, HEAD, 64, W - 400)
         text(ctx, line, 200, H / 2 + 20, color, a, size=sz)
         _bar(ctx, 200, H / 2 + 60, 120, 4, a)
-    elif v == 2:
-        sz = _fit(ctx, line.upper(), MONO, 40, W - 300)
-        _mono(ctx, line.upper(), W / 2, H / 2, a, color, sz, "center", 10)
+    elif v == 2:    # tracked mono caps; long lines break at sentence ends
+        up = line.upper()
+        parts = [p_.strip() + ("." if not p_.strip().endswith((".", "?", "!")) else "")
+                 for p_ in up.split(". ")] if len(up) > 48 else [up]
+        sz = min(_fit(ctx, p_, MONO, 40, W - 300 - len(p_) * 10, lo=24) for p_ in parts)
+        y0 = H / 2 - (len(parts) - 1) * sz * 0.9
+        for i, p_ in enumerate(parts):
+            _mono(ctx, p_, W / 2, y0 + i * sz * 1.8, a, color, sz, "center", 10)
     else:
         sz = _fit(ctx, line, SERIF, 60, W - 400)
         text(ctx, line, W / 2, H - 260, color, a, align="center", face=SERIF, size=sz, italic=True)
