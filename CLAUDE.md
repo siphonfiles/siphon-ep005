@@ -21,6 +21,7 @@
 | 2026-12-02 | **Bucla de verificare 1 (Release `ep005-render-1`, 107 scene):** conținut desenat pe ecranele goale (`scripts/ep005_screen_content.py`, originalele `*_blank.jpg`): t1 monitorul cu depunerea de $80M (9 oct, 16:39 UTC), t4 telefonul cu ecranul de blocare 20:50 + notificare, a4 laptopul „Wallet connected”, d4 balanța 0.00 / LIQUIDATED, e2 afișajul 9,999,999, f2 ecranul de scriere; toate marcate ILLUSTRATIVE. Bifa din `explainer_v` v2 lipsea din font (pătrat gol) → desenată; `statement_v` v2 tăia fraza lungă din h3 → se rupe pe propoziții. Restul scenelor (fonturi, surse, teme, fără repetări) în regulă. Randare `ep005-render-2` |
 | 2026-12-02 | **Thomas ziua 2 (10:02):** a10, b8, b9 reușite din cota gratuită, $0 → **7/16**. Randare `ep005-render-3` cu ele în montaj. Ziua 3: 3 dec, 10:04 (c9, d10, d11) |
 | 2026-12-03 | **Thomas ziua 3 (10:05):** c9, d10, d11 reușite din cota gratuită, $0 → **10/16**. Randare `ep005-render-4`. Ziua 4: 4 dec, 10:07 (e7, f7, h5); ziua 5: h7, k6, k7 |
+| 2026-12-04 | **Thomas ziua 4 (10:08):** e7, f7, h5 reușite din cota gratuită, $0 → **13/16**. Randare `ep005-render-5`. Ziua 5: 5 dec, 10:10 (h7, k6, k7) |
 ---
 
 Acesta e fișierul de context al proiectului. Orice sesiune Claude care deschide repo-ul îl citește primul.
