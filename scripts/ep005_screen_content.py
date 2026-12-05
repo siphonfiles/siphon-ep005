@@ -92,6 +92,40 @@ def deposit_screen(w, h):
     return im
 
 
+def trade_screen(kind):
+    def build(w, h):
+        import random
+        rnd = random.Random(hash(kind) % 1000)
+        im = Image.new("RGB", (w, h), (14, 19, 27)); d = ImageDraw.Draw(im)
+        d.rectangle((0, 0, w, h * 0.12), fill=(24, 30, 40))
+        d.text((w * 0.03, h * 0.06), kind, font=f(int(h * 0.07)), fill=INK, anchor="lm")
+        d.text((w * 0.97, h * 0.06), "ILLUSTRATIVE", font=f(int(h * 0.045), False), fill=(90, 98, 108), anchor="rm")
+        if kind.startswith("POSITION"):
+            for i, (k, v, c) in enumerate([("SIDE", "SHORT", (240, 70, 75)), ("ASSET", "BTC", INK),
+                                            ("MARGIN", "CROSS", INK), ("PnL", "+", (120, 210, 150))]):
+                y = h * (0.26 + i * 0.17)
+                d.text((w * 0.06, y), k, font=f(int(h * 0.07), False), fill=GREY, anchor="lm")
+                d.text((w * 0.94, y), v, font=f(int(h * 0.1)), fill=c, anchor="rm")
+            return im
+        if kind.startswith("ORDER"):
+            for i in range(9):
+                y = h * (0.2 + i * 0.085)
+                bw = w * (0.15 + rnd.random() * 0.55)
+                col = (120, 50, 52) if i < 4 else (40, 90, 70)
+                d.rectangle((w - bw, y, w * 0.97, y + h * 0.06), fill=col)
+            return im
+        # falling price line
+        n = 60; pts = []; v = 0.25
+        for i in range(n):
+            v += rnd.uniform(-0.006, 0.012) * (1 if i < n * 0.55 else 2.6)
+            pts.append((w * (0.04 + 0.92 * i / (n - 1)), h * (0.2 + min(0.72, v))))
+        for gy in range(4):
+            yy = h * (0.25 + gy * 0.18); d.line((0, yy, w, yy), fill=(30, 38, 50), width=2)
+        d.line(pts, fill=COP, width=max(3, int(h * 0.012)))
+        return im
+    return build
+
+
 def lcd(w, h):
     im = Image.new("RGB", (w, h), (20, 26, 22)); d = ImageDraw.Draw(im)
     d.text((w * 0.94, h * 0.55), "9,999,999", font=f(int(h * 0.62)), fill=(150, 220, 170), anchor="rm")
@@ -109,6 +143,7 @@ def post_compose(w, h):
 
 # name: (quad TL,TR,BR,BL in image pixels, content builder, content size)
 SCREENS = {
+    "c3_trader_back": None,
     "t1_deposit_desk": ([(492, 226), (1294, 226), (1294, 650), (492, 650)], deposit_screen, (1000, 530), 60, 90, (730, 408, 1050, 448)),
     "t4_phone_marble": ([(410, 636), (1210, 436), (1530, 544), (680, 800)], lock_landscape, (820, 340)),
     "d4_phone_sofa": ([(826, 302), (1012, 326), (842, 722), (690, 698)], balance_app, (360, 760)),
@@ -150,6 +185,47 @@ def apply(name, quad, build, size, smax=40, dmax=70, clear=None):
     print(name, f"{screen.sum()} px")
 
 
+MULTI = {"c3_trader_back": [
+    ([(30, 22), (600, 22), (600, 296), (30, 296)], trade_screen("BTC-PERP · 1H"), (900, 430)),
+    ([(680, 22), (1252, 22), (1252, 296), (680, 296)], trade_screen("ORDER BOOK"), (900, 430)),
+    ([(1332, 22), (1908, 22), (1908, 296), (1332, 296)], trade_screen("ETH-PERP · 1H"), (900, 430)),
+    ([(22, 402), (600, 402), (600, 684), (22, 684)], trade_screen("POSITION"), (900, 440)),
+    ([(670, 400), (1252, 400), (1252, 684), (670, 684)], trade_screen("BTC-PERP · 5M"), (900, 440)),
+    ([(1330, 400), (1908, 400), (1908, 684), (1330, 684)], trade_screen("ORDER BOOK · ETH"), (900, 440))]}
+
+
+def apply_multi(name, screens, smax=70, dmax=230):
+    src = os.path.join(IMG, name + ".jpg")
+    blank = os.path.join(IMG, name + "_blank.jpg")
+    if not os.path.exists(blank):
+        os.rename(src, blank)
+    base = Image.open(blank).convert("RGB")
+    W, H = base.size
+    arr = np.asarray(base, dtype=np.float32)
+    out = arr.copy()
+    for quad, build, (w, h) in screens:
+        content = build(w, h)
+        warped = np.asarray(content.transform((W, H), Image.PERSPECTIVE,
+                                              coeffs(quad, [(0, 0), (w, 0), (w, h), (0, h)]), Image.BICUBIC),
+                            dtype=np.float32)
+        poly = Image.new("L", (W, H), 0)
+        ImageDraw.Draw(poly).polygon(quad, fill=255)
+        pm = np.asarray(poly) > 0
+        sat = arr.max(axis=2) - arr.min(axis=2)
+        ref = np.median(arr[pm], axis=0)
+        dist = np.sqrt(((arr - ref) ** 2).sum(axis=2))
+        screen = pm & (sat < smax) & (dist < dmax) & (arr.mean(axis=2) > 45)
+        m = Image.fromarray((screen * 255).astype(np.uint8)).filter(ImageFilter.MinFilter(3)).filter(
+            ImageFilter.GaussianBlur(1.5))
+        m = np.asarray(m, dtype=np.float32)[..., None] / 255.0 * 0.9
+        out = out * (1 - m) + warped * m + np.clip(arr - ref, 0, None) * m * 0.25
+    Image.fromarray(np.clip(out, 0, 255).astype(np.uint8)).save(src, quality=93)
+    print(name, "multi")
+
+
 if __name__ == "__main__":
     for n, args in SCREENS.items():
-        apply(n, *args)
+        if n in MULTI:
+            apply_multi(n, MULTI[n])
+        else:
+            apply(n, *args)

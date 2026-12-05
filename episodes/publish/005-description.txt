@@ -1,0 +1,43 @@
+A Thursday afternoon. $80 million lands in a trading account on Hyperliquid, with no name on it, just an address. The account bets that Bitcoin and Ether will fall. About 28 hours later, a single post announces a 100% tariff on China, and in one day more than $19 billion of leveraged positions are wiped out, the largest such day on record by CoinGlass data. That night the account takes out just under $150 million, in 15 withdrawals of $9,999,999.
+
+This is the story of 10 October 2025: the account that was standing on the other side, the Binance pricing fix that was announced but not yet live, the name that was published and denied, and the letter Congress sent almost a year later.
+
+STATUS AS OF 28 NOVEMBER 2026: the trader has not been identified by any authority, and we do not name anyone. An on-chain researcher published an alleged identity; the person named publicly denied that the funds were his. Nobody has been charged. The House Oversight Committee's letter of 29 September 2026 names no trader and accuses Hyperliquid of no wrongdoing; we found no public reply from Hyperliquid. A short position before bad news is not, by itself, a crime. Binance says the October 10 pricing failures did not cause the crash; rival exchanges dispute that. Details may have changed after publication; if the account is ever identified, we will update this description.
+
+Narrated by Thomas Archer, the AI narrator of Siphon Files. His face and voice are synthetic. Illustrations are AI-generated; app and phone screens shown in illustrations are illustrative, not real. Quotes from real people and companies appear as text only.
+
+Not financial advice. Nothing in this video is a recommendation to trade, use leverage or use any exchange.
+
+CHAPTERS
+0:00 $80 million, no name
+0:50 The deposit
+1:47 The notice
+2:58 The countdown
+4:04 The fall
+5:34 The exit
+6:08 The name
+7:01 The bill
+7:37 The letter
+8:23 What the ledger says
+
+SOURCES (every claim in the video is tagged [S#])
+[S1] Hyperliquid public ledger, account 0xb317D2BC2D3d2Df5Fa441B5bAE0AB9d8b07283ae (deposit 9 Oct 2025 16:39 UTC; 15 withdrawals of 9,999,999 USDC on 10 Oct 2025, 22:32-22:34 UTC): https://app.hyperliquid.xyz/explorer/address/0xb317D2BC2D3d2Df5Fa441B5bAE0AB9d8b07283ae
+[S2] Donald J. Trump, Truth Social, 10 Oct 2025, 14:57 UTC: https://truthsocial.com/@realDonaldTrump/posts/115350455734003647
+[S3] Donald J. Trump, Truth Social, 10 Oct 2025, 20:50 UTC: https://truthsocial.com/@realDonaldTrump/posts/115351840469973590
+[S4] Galaxy Research, "Crypto's Most Violent Flash Crash Ever" (Galaxy discloses financial interests in Binance and Hyperliquid): https://x.com/glxyresearch/status/1978524471733501994
+[S5] Charles-Henry Monchau (Syz), Investing.com, 22 Oct 2025, citing Arkham and Lookonchain
+[S6] CoinGlass liquidation data, 10-11 Oct 2025 (exchanges report partially)
+[S7] Binance Margin announcement, 6 Oct 2025, updated 11 Oct 2025: https://www.binance.com/en/support/announcement/detail/d6deec042d784b6ba5d8710a8c69d79d
+[S8] Binance, "The October 10 Crypto Market Flash Crash: What Happened and Binance's Response": https://www.binance.com/en/square/post/35795256795473
+[S9] Garrett Jin (@GarrettBullish) on X, 13-14 Oct 2025
+[S10] Eye (@eyeonchains) on X, 11 and 14 Oct 2025
+[S11] House Committee on Oversight and Government Reform, letter from Chairman James Comer to Jeff Yan, 29 Sep 2026: https://oversight.house.gov/wp-content/uploads/2026/09/Hyperliquid-Letter-9.29.26.pdf
+[S12] PANews, 6 and 11 Oct 2025 (change originally effective 14 Oct 2025)
+[S13] GNcrypto, 2 Oct 2026; Hyperliquid's X account checked 28 Nov 2026
+[S14] Ethena / Guy Young (@gdog97_) on X, 11-13 Oct 2025
+[S15] Associated Press / NBC News, 3-4 Nov 2026 (2026 midterm results)
+[S16] Jeff Yan (@chameleon_jeff) on X, 11 and 13 Oct 2025
+[S17] Star Xu (OKX), public statements from 31 Jan 2026; Binance's reply in [S8]
+[S18] China Ministry of Commerce, announcements No. 61 and 62 of 9 Oct 2025; English translation by CSET, Georgetown: https://cset.georgetown.edu/publication/mofcom-notice-2025-61/
+
+#Hyperliquid #CryptoCrash #Bitcoin
