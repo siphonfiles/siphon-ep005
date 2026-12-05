@@ -11,7 +11,9 @@ Video: Release `ep005-render-N` from `render-ep005.yml` (scale 1 = 1080p + 720p 
 | English captions | `episodes/publish/005-captions-en.srt` (`scripts/make_captions_ep005.py`) |
 | Captions in 14 languages | `episodes/publish/captions005/005-captions-<lang>.srt` (ro, es, pt-BR, de, fr, it, pl, tr, ru, id, vi, hi, ja, ko; built and checked with `scripts/build_captions_ep005.py`) |
 
-## Title options (the owner chooses; simple, case name in the title, no "Inside…")
+## Title — CHOSEN by the owner (5 Dec 2026, 13:26): **October 10th: Who Bet on the Crash?** (translations: `005-titles.md`)
+
+## Title options (history) (the owner chooses; simple, case name in the title, no "Inside…")
 1. **Who Bet $1.1 Billion on the October 10th Crypto Crash?** (recommended after the YouTube check on 5 Dec: the videos with views on this case use "October 10th", "crypto crash", "$19B"; "Hyperliquid whale" searches return almost nothing on the case)
 2. $19 Billion Wiped Out. One Account Was Ready.
 3. The Hyperliquid Whale Who Shorted Before Trump's Tariff Post
