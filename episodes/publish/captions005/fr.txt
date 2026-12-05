@@ -1,0 +1,133 @@
+Un jeudi après-midi. 80 millions de dollars arrivent sur un compte de trading.
+Aucun nom dessus. Juste une adresse.
+Le compte commence à parier que le Bitcoin va baisser.
+28 heures plus tard, le président des États-Unis publie un seul message.
+En une seule journée, 19 milliards de dollars de paris d'autres personnes sont effacés.
+Et le compte retire 150 millions de dollars.
+Un an plus tard, le Congrès a demandé qui c'était.
+Je suis Thomas Archer, le narrateur IA de Siphon Files.
+Chaque affirmation de cette vidéo a une source.
+Nous ne nommerons pas le trader. Personne n'a prouvé qui c'est.
+9 octobre 2025. 16:39 UTC.
+80 millions de dollars en stablecoins arrivent sur Hyperliquid. Un seul dépôt.
+On peut encore le voir aujourd'hui dans le registre public.
+Hyperliquid est une plateforme qui tourne sur sa propre blockchain. Chaque ordre est public.
+Les personnes derrière les ordres, non.
+On n'ouvre pas de compte avec un passeport. On connecte un portefeuille.
+Le Congrès décrira plus tard une plateforme apparemment sans vérification d'identité.
+Le compte ouvre un short. Un pari qui gagne si le prix baisse. D'abord sur le Bitcoin.
+Puis sur l'Ether.
+Et il utilise l'effet de levier. Une taille empruntée : chaque mouvement compte plusieurs fois.
+Le lendemain après-midi, les traqueurs on-chain évaluaient la position à environ 1,1 milliard de dollars.
+Mais un pari de cette taille a besoin d'une très forte chute.
+Qu'est-ce qui allait casser ?
+Commençons par un avis publié trois jours plus tôt.
+Le 6 octobre, Binance, la plus grande plateforme crypto au monde,
+a publié une annonce de routine.
+Elle portait sur deux jetons que les traders déposent en garantie. Wrapped Beacon Ether.
+Et Binance Staked Sol.
+La garantie, c'est ce qu'on dépose pour que la plateforme nous laisse emprunter.
+Si sa valeur baisse assez, la plateforme vous liquide.
+Chacun représente une pièce bloquée, qui rapporte des intérêts.
+Donc chacun devrait valoir à peu près autant que cette pièce.
+Mais le système de marge de Binance ne les évaluait pas seulement ainsi.
+Une partie du prix venait du propre carnet d'ordres de Binance. 20 % pour un jeton.
+30 % pour l'autre.
+Donc si ces jetons étaient bradés sur Binance seulement, la garantie fondait.
+Même sans aucun problème en dessous.
+Binance a dit qu'elle retirerait son propre carnet d'ordres de la formule.
+Pour minimiser le risque de décrochage.
+Le changement était prévu pour le 14 octobre.
+La correction était annoncée. La date était publique.
+Et le krach est arrivé 4 jours avant.
+Un troisième jeton allait casser de la même façon.
+L'USDe, un dollar synthétique créé par Ethena. L'avis ne le mentionnait pas.
+Vendredi 10. 14:57 UTC.
+Donald Trump publie sur Truth Social.
+« La Chine devient très hostile », écrit-il.
+« Une hausse massive des droits de douane » est à l'étude.
+Les marchés baissent. Le short est déjà gagnant.
+Plus de 27 millions de dollars sur le papier, selon un traqueur.
+À ce moment-là, disent les traqueurs, il était short d'environ 6 200 Bitcoin et 91 000 Ether.
+Mais le compte ne ferme pas. Il renforce.
+20:49 UTC.
+Galaxy Research a écrit ensuite que le compte avait fini son short sur le Bitcoin
+à cette minute.
+Une minute plus tard, le second message arrive.
+« À partir du 1er novembre, les États-Unis imposeront à la Chine des droits de 100 %. » « En plus
+de tout droit de douane déjà en vigueur. »
+Ici, séparons deux choses. Ce qui est enregistré. Et ce qui est compté.
+Le dépôt est on-chain. L'écart d'une minute est le décompte d'une seule société.
+Le Bitcoin chute. En 30 minutes, le pire est passé.
+Tous ceux qui avaient emprunté pour parier sur la hausse obtiennent le même résultat. La liquidation.
+La plateforme ferme la position et garde la garantie.
+Puis, à 21:18, autre chose lâche.
+Sur Binance, le système qui transfère l'argent entre les comptes d'un même utilisateur ralentit.
+Pendant 33 minutes.
+Certains ouvrent l'appli et voient un solde à zéro.
+À 21:36, la seconde panne. Celle dont parlait l'avis.
+Sur Binance, l'USDe tombe à environ 65 cents.
+Sur les autres plateformes, il reste proche de 1 dollar.
+Le Wrapped Beacon Ether, qui devrait suivre l'Ether, descend jusqu'à 430 dollars.
+Les comptes qui ont ces jetons en garantie semblent donc, sur le papier, presque vides.
+Et la machine les liquide.
+Une pièce, Cosmos, affiche brièvement un prix proche de zéro.
+Sur Hyperliquid, rien n'est tombé en panne.
+Son cofondateur a annoncé zéro panne et zéro créance irrécouvrable.
+Mais pour la première fois en plus de 2 ans,
+la plateforme a dû fermer des positions gagnantes pour couvrir les perdants.
+Rien n'a été piraté. Aucune clé n'a été volée.
+La plateforme a cru son propre carnet d'ordres.
+En 24 heures, plus de 19 milliards de dollars de positions sont fermés de force.
+La plus grosse journée de ce type jamais enregistrée, selon CoinGlass.
+Environ 1,6 million de comptes.
+Quelques heures plus tôt, un compte se tenait de l'autre côté.
+Et le compte de jeudi ?
+À 22:32 cette nuit-là, il commence à retirer.
+9 999 999 dollars.
+Puis encore. Et encore. 15 fois en 94 secondes.
+Un peu moins de 150 millions de dollars. 1 heure et 42 minutes après le message.
+Les estimations du profit vont de 150 à 200 millions de dollars,
+selon qui a compté.
+Alors, qui ?
+En un jour, un chercheur on-chain connu sous le nom d'Eye a publié une identité présumée.
+Garrett Jin, ancien dirigeant d'une plateforme.
+Jin a répondu publiquement. « Le fonds n'est pas à moi », a-t-il écrit. « Il est à mes clients. »
+Il a parlé de couverture partielle.
+Et il a écrit que sa société ne pouvait pas prédire quand le président pourrait riposter contre
+la Chine.
+Trois jours après le premier fil, Eye a écrit que Jin n'était sans doute qu'un prête-nom.
+Les sources étaient anonymes.
+Cela ne prouve rien.
+D'autres chercheurs ont douté du lien.
+Et Galaxy Research, la société qui a compté les minutes,
+a écrit qu'elle n'avait aucun moyen de prouver la thèse de l'initié.
+Un short avant une mauvaise nouvelle n'est pas, en soi, un crime.
+La Chine avait annoncé de nouveaux contrôles à l'exportation la veille.
+Le premier message sur les droits de douane est resté public près de six heures. Lisible par tous.
+Binance a payé. Plus de 328 millions de dollars aux utilisateurs touchés par les prix faussés.
+Elle a aussi annoncé un programme d'aide de 300 millions et 100 millions de prêts.
+Et elle a avancé la correction. Du 14 au 11. Le lendemain du krach.
+Mais dans son rapport, des mois plus tard,
+Binance a dit que les deux pannes n'avaient pas causé le krach.
+Environ trois quarts des liquidations, selon elle, sont arrivées avant que les prix ne cassent.
+Les plateformes rivales le contestent.
+À la date de cette vidéo, le débat reste ouvert.
+29 septembre 2026. Presque un an plus tard.
+James Comer, président de la commission de contrôle de la Chambre,
+écrit au cofondateur d'Hyperliquid.
+Il décrit un gros short, placé avant une décision douanière pas encore publique.
+Il qualifie l'opération de « précisément synchronisée avec une décision gouvernementale non publique ».
+La lettre ne nomme aucun trader. Elle n'accuse Hyperliquid d'aucune faute.
+Elle demande des documents avant le 13 octobre.
+À la date de cette vidéo, il n'y a pas de réponse publique.
+Aux élections de novembre, la Chambre est passée aux démocrates.
+La commission aura un nouveau président en janvier.
+Si quelqu'un continuera à demander, on l'ignore.
+Voici donc ce que dit le registre.
+80 millions entrés. Un jeudi après-midi.
+150 millions sortis. Un vendredi soir.
+15 retraits. Chacun à un seul dollar de 10 millions.
+Et une adresse qui n'a toujours pas de nom.
+Si cela change, nous mettrons à jour la description.
+Je suis Thomas Archer. Ici Siphon Files.

@@ -1,0 +1,133 @@
+O după-amiază de joi. 80 de milioane de dolari ajung într-un cont de tranzacționare.
+Nu există niciun nume pe el. Doar o adresă.
+Contul începe să parieze că Bitcoin va scădea.
+28 de ore mai târziu, președintele Statelor Unite publică un singur mesaj.
+Într-o singură zi, pariuri ale altor oameni de 19 miliarde de dolari sunt șterse.
+Iar contul scoate 150 de milioane de dolari.
+Un an mai târziu, Congresul a întrebat cine era.
+Sunt Thomas Archer, naratorul AI al Siphon Files.
+Fiecare afirmație din acest video are o sursă.
+Nu vom numi traderul. Nimeni n-a dovedit cine este.
+9 octombrie 2025. 16:39 UTC.
+80 de milioane de dolari în stablecoin-uri ajung pe Hyperliquid. Un singur depozit.
+Îl poți vedea și azi în registrul public.
+Hyperliquid e o bursă care rulează pe propriul blockchain. Fiecare ordin e public.
+Oamenii din spatele ordinelor nu sunt.
+Nu deschizi un cont cu pașaportul. Conectezi un portofel.
+Congresul avea să descrie o platformă aparent fără verificarea identității.
+Contul deschide un short. Un pariu care câștigă dacă prețul scade. Întâi pe Bitcoin.
+Apoi pe Ether.
+Și folosește efect de levier. Mărime împrumutată, deci orice mișcare contează de multe ori.
+A doua zi după-amiază, trackerele on-chain estimau poziția la circa 1,1 miliarde de dolari.
+Dar un pariu de mărimea asta are nevoie de o cădere foarte mare.
+Deci ce era pe cale să se rupă?
+Să începem cu un anunț publicat cu trei zile înainte.
+Pe 6 octombrie, Binance, cea mai mare bursă crypto din lume,
+a publicat un anunț de rutină.
+Era despre doi tokeni pe care traderii îi depun drept garanție. Wrapped Beacon Ether.
+Și Binance Staked Sol.
+Garanția e ce pui jos ca bursa să te lase să împrumuți.
+Dacă valoarea ei scade destul, bursa te lichidează.
+Fiecare reprezintă o monedă blocată, care aduce dobândă.
+Deci fiecare ar trebui să valoreze cam cât acea monedă.
+Dar sistemul de marjă al Binance nu îi evalua doar așa.
+O parte din preț venea din registrul de ordine al Binance. 20% pentru un token.
+30% pentru celălalt.
+Deci dacă acești tokeni erau vânduți masiv doar pe Binance, garanția se micșora.
+Chiar fără nicio problemă dedesubt.
+Binance a spus că va scoate propriul registru de ordine din formulă.
+Ca să reducă riscul de depegging.
+Schimbarea era programată pentru 14 octombrie.
+Remedierea fusese anunțată. Data era publică.
+Iar prăbușirea a venit cu 4 zile înainte.
+Un al treilea token avea să cedeze la fel.
+USDe, un dolar sintetic făcut de Ethena. Anunțul nu-l menționa.
+Vineri, 10 octombrie. 14:57 UTC.
+Donald Trump postează pe Truth Social.
+„China devine foarte ostilă”, scrie el.
+„O creștere masivă a tarifelor” este în calcul.
+Piețele scad. Short-ul e deja pe profit.
+Peste 27 de milioane de dolari pe hârtie, după socoteala unui tracker.
+Până atunci, spun trackerele, avea short circa 6.200 de Bitcoin și 91.000 de Ether.
+Dar contul nu închide. Adaugă.
+20:49 UTC.
+Galaxy Research a scris ulterior că acel cont și-a terminat short-ul pe Bitcoin chiar
+în acest minut.
+Un minut mai târziu vine a doua postare.
+„De la 1 noiembrie, Statele Unite vor impune Chinei un tarif de 100%.” „Peste
+orice tarif deja în vigoare.”
+Aici, să ținem separat două lucruri. Ce e înregistrat. Și ce e numărat.
+Depozitul e on-chain. Diferența de un minut e numărătoarea unei singure firme.
+Bitcoin cade. În 30 de minute, partea cea mai rea s-a petrecut.
+Toți cei care se împrumutaseră ca să parieze pe creștere au același rezultat. Lichidare.
+Bursa închide poziția și păstrează garanția.
+Apoi, la 21:18, cedează altceva.
+Pe Binance, sistemul care mută bani între conturile aceluiași utilizator încetinește.
+Timp de 33 de minute.
+Unii utilizatori deschid aplicația și văd soldul zero.
+La 21:36, a doua defecțiune. Cea despre care era anunțul.
+Pe Binance, USDe scade la circa 65 de cenți.
+Pe alte platforme rămâne aproape de 1 dolar.
+Wrapped Beacon Ether, care ar trebui să urmeze Ether, ajunge și la 430 de dolari.
+Așa că, pe hârtie, conturile cu acești tokeni drept garanție par aproape goale.
+Iar mașinăria le lichidează.
+O monedă, Cosmos, arată pentru scurt timp un preț aproape de zero.
+Pe Hyperliquid, nimic n-a picat.
+Cofondatorul a raportat funcționare continuă și zero datorii neacoperite.
+Dar pentru prima dată în mai bine de 2 ani,
+bursa a trebuit să închidă poziții câștigătoare ca să acopere pierzătorii.
+Nimic n-a fost spart. Nicio cheie n-a fost furată.
+Bursa și-a crezut propriul registru de ordine.
+În 24 de ore, poziții de peste 19 miliarde de dolari sunt închise forțat.
+Cea mai mare zi de acest fel înregistrată, după datele CoinGlass.
+Circa 1,6 milioane de conturi.
+Cu câteva ore înainte, un cont stătuse de partea cealaltă.
+Și contul de joi?
+La 22:32 în noaptea aceea, începe să retragă.
+9.999.999 de dolari.
+Apoi iar. Și iar. De 15 ori în 94 de secunde.
+Puțin sub 150 de milioane de dolari. La 1 oră și 42 de minute după postare.
+Estimările profitului merg de la 150 la 200 de milioane de dolari,
+după cine a numărat.
+Deci cine era?
+Într-o zi, un cercetător on-chain cunoscut ca Eye a publicat o presupusă identitate.
+Garrett Jin, fost director al unei burse.
+Jin a răspuns public. „Fondul nu e al meu”, a scris. „E al clienților mei.”
+A numit short-ul o acoperire parțială.
+Și a scris că firma lui nu poate prevedea când președintele ar putea riposta împotriva
+Chinei.
+La trei zile după primul thread, Eye a scris că Jin era probabil doar un paravan.
+Sursele erau anonime.
+Asta nu dovedește nimic.
+Alți cercetători s-au îndoit de legătură.
+Iar Galaxy Research, firma care a numărat minutele,
+a scris că nu avea cum să dovedească povestea cu insiderul.
+Un short înaintea unei vești proaste nu e, în sine, o infracțiune.
+China anunțase noi controale la export cu o zi înainte.
+Prima postare despre tarife a fost publică aproape șase ore. Oricine o putea citi.
+Binance a plătit. Peste 328 de milioane de dolari, utilizatorilor loviți de prețurile greșite.
+A mai anunțat un program de ajutor de 300 de milioane și 100 de milioane în împrumuturi.
+Și a adus remedierea mai devreme. De pe 14 pe 11. A doua zi după prăbușire.
+Dar în propriul raport, luni mai târziu,
+Binance a spus că cele două defecțiuni n-au cauzat prăbușirea.
+Circa trei sferturi din lichidări, a spus, au venit înainte ca prețurile să se strice.
+Bursele rivale contestă asta.
+La data realizării acestui video, disputa e încă deschisă.
+29 septembrie 2026. Aproape un an mai târziu.
+James Comer, șeful Comisiei de Supraveghere a Camerei,
+îi scrie cofondatorului Hyperliquid.
+Descrie un short mare, plasat înaintea unei decizii tarifare încă nepublice.
+Numește tranzacția „sincronizată precis cu o decizie guvernamentală nepublică”.
+Scrisoarea nu numește niciun trader. Nu acuză Hyperliquid de nicio faptă.
+Cere documente până pe 13 octombrie.
+La data realizării acestui video, nu există un răspuns public.
+La alegerile din noiembrie, controlul Camerei a trecut la democrați.
+Comisia primește un nou președinte în ianuarie.
+Dacă va mai întreba cineva, nu știm.
+Iată deci ce spune registrul.
+80 de milioane intrate. Într-o după-amiază de joi.
+150 de milioane ieșite. Într-o noapte de vineri.
+15 retrageri. Fiecare cu un singur dolar sub 10 milioane.
+Și o adresă care încă n-are nume.
+Dacă se schimbă ceva, actualizăm descrierea de mai jos.
+Sunt Thomas Archer. Aici e Siphon Files.

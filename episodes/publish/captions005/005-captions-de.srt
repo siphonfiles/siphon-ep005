@@ -1,0 +1,531 @@
+1
+00:00:01,200 --> 00:00:05,311
+Ein Donnerstagnachmittag. 80 Millionen Dollar landen auf einem Handelskonto.
+
+2
+00:00:08,211 --> 00:00:10,379
+Kein Name steht darauf. Nur eine Adresse.
+
+3
+00:00:11,279 --> 00:00:13,636
+Das Konto beginnt darauf zu wetten, dass Bitcoin fällt.
+
+4
+00:00:14,535 --> 00:00:18,796
+28 Stunden später veröffentlicht der US-Präsident eine einzige Nachricht.
+
+5
+00:00:19,697 --> 00:00:23,324
+An einem einzigen Tag werden Wetten anderer im Wert von 19 Milliarden Dollar ausgelöscht.
+
+6
+00:00:25,823 --> 00:00:29,790
+Und das Konto zieht 150 Millionen Dollar ab.
+
+7
+00:00:30,690 --> 00:00:33,222
+Ein Jahr später fragte der Kongress, wer es war.
+
+8
+00:00:39,472 --> 00:00:42,842
+Ich bin Thomas Archer, der KI-Erzähler von Siphon Files.
+
+9
+00:00:43,343 --> 00:00:45,761
+Jede Aussage in diesem Video hat eine Quelle.
+
+10
+00:00:46,360 --> 00:00:49,356
+Wir nennen den Trader nicht. Niemand hat bewiesen, wer es ist.
+
+11
+00:00:52,456 --> 00:00:58,022
+9. Oktober 2025. 16:39 UTC.
+
+12
+00:00:58,723 --> 00:01:02,211
+80 Millionen Dollar in Stablecoins kommen bei Hyperliquid an. Eine einzige Einzahlung.
+
+13
+00:01:02,251 --> 00:01:04,939
+Man kann sie heute noch im öffentlichen Register sehen.
+
+14
+00:01:05,638 --> 00:01:09,919
+Hyperliquid ist eine Börse auf einer eigenen Blockchain. Jede Order ist öffentlich.
+
+15
+00:01:09,959 --> 00:01:11,909
+Die Menschen hinter den Orders nicht.
+
+16
+00:01:12,510 --> 00:01:15,925
+Man eröffnet kein Konto mit dem Pass. Man verbindet eine Wallet.
+
+17
+00:01:15,965 --> 00:01:20,391
+Der Kongress beschrieb später eine Plattform offenbar ohne Identitätsprüfung.
+
+18
+00:01:21,091 --> 00:01:26,046
+Das Konto eröffnet einen Short. Eine Wette, die gewinnt, wenn der Preis fällt. Zuerst auf Bitcoin.
+
+19
+00:01:26,086 --> 00:01:26,918
+Dann auf Ether.
+
+20
+00:01:27,518 --> 00:01:31,945
+Und es nutzt Hebel. Geliehene Größe, also zählt jede Bewegung um ein Vielfaches.
+
+21
+00:01:32,546 --> 00:01:38,020
+Am nächsten Nachmittag schätzten On-Chain-Tracker die Position auf etwa 1,1 Milliarden Dollar.
+
+22
+00:01:38,819 --> 00:01:41,424
+Aber eine Wette dieser Größe braucht einen sehr tiefen Fall.
+
+23
+00:01:42,324 --> 00:01:43,593
+Was drohte also zu brechen?
+
+24
+00:01:44,193 --> 00:01:46,468
+Beginnen wir mit einer Mitteilung von drei Tagen zuvor.
+
+25
+00:01:50,468 --> 00:01:54,062
+Am 6. Oktober veröffentlichte Binance, die größte Kryptobörse der Welt,
+
+26
+00:01:54,102 --> 00:01:56,134
+eine Routineankündigung.
+
+27
+00:01:56,735 --> 00:02:01,186
+Es ging um zwei Token, die Trader als Sicherheit hinterlegen. Wrapped Beacon Ether.
+
+28
+00:02:01,226 --> 00:02:02,550
+Und Binance Staked Sol.
+
+29
+00:02:03,149 --> 00:02:06,521
+Eine Sicherheit ist das, was man hinterlegt, damit die Börse einen leihen lässt.
+
+30
+00:02:06,561 --> 00:02:09,654
+Fällt ihr Wert weit genug, verkauft die Börse einen glatt.
+
+31
+00:02:10,254 --> 00:02:13,548
+Jeder steht für eine weggesperrte Münze, die Zinsen bringt.
+
+32
+00:02:13,588 --> 00:02:16,204
+Also sollte jeder ungefähr so viel wert sein wie diese Münze.
+
+33
+00:02:16,804 --> 00:02:20,428
+Aber das Margin-System von Binance bewertete sie nicht nur so.
+
+34
+00:02:20,468 --> 00:02:24,826
+Ein Teil des Preises kam aus dem eigenen Orderbuch von Binance. 20 % für einen Token.
+
+35
+00:02:24,866 --> 00:02:25,965
+30 % für den anderen.
+
+36
+00:02:28,665 --> 00:02:32,368
+Würden diese Token also nur auf Binance abgestoßen, schrumpfte die Sicherheit.
+
+37
+00:02:32,408 --> 00:02:34,109
+Auch wenn darunter alles in Ordnung war.
+
+38
+00:02:34,809 --> 00:02:37,978
+Binance kündigte an, das eigene Orderbuch aus der Formel zu nehmen.
+
+39
+00:02:38,018 --> 00:02:39,696
+Um das Risiko eines Depegs zu minimieren.
+
+40
+00:02:40,396 --> 00:02:42,850
+Die Änderung war für den 14. Oktober geplant.
+
+41
+00:02:45,150 --> 00:02:47,658
+Die Korrektur war angekündigt. Das Datum war öffentlich.
+
+42
+00:02:48,258 --> 00:02:50,147
+Und der Crash kam 4 Tage davor.
+
+43
+00:02:51,047 --> 00:02:53,347
+Ein dritter Token würde auf dieselbe Weise brechen.
+
+44
+00:02:53,387 --> 00:02:57,588
+USDe, ein synthetischer Dollar von Ethena. Die Mitteilung erwähnte ihn nicht.
+
+45
+00:03:01,989 --> 00:03:05,278
+Freitag, der 10. 14:57 UTC.
+
+46
+00:03:05,877 --> 00:03:07,694
+Donald Trump postet auf Truth Social.
+
+47
+00:03:07,734 --> 00:03:10,028
+„China wird sehr feindselig“, schreibt er.
+
+48
+00:03:10,068 --> 00:03:12,827
+„Eine massive Erhöhung der Zölle“ werde berechnet.
+
+49
+00:03:13,527 --> 00:03:16,594
+Die Märkte geben nach. Der Short ist bereits im Gewinn.
+
+50
+00:03:16,634 --> 00:03:20,517
+Mehr als 27 Millionen Dollar auf dem Papier, laut einem Tracker.
+
+51
+00:03:21,118 --> 00:03:26,888
+Da war das Konto, laut den Trackern, etwa 6.200 Bitcoin und 91.000 Ether short.
+
+52
+00:03:27,488 --> 00:03:29,761
+Aber das Konto schließt nicht. Es stockt auf.
+
+53
+00:03:33,561 --> 00:03:34,161
+20:49 UTC.
+
+54
+00:03:34,201 --> 00:03:39,477
+Galaxy Research schrieb später, das Konto habe seinen Bitcoin-Short genau in dieser
+
+55
+00:03:39,517 --> 00:03:40,285
+Minute beendet.
+
+56
+00:03:41,085 --> 00:03:43,403
+Eine Minute später kommt der zweite Post.
+
+57
+00:03:46,304 --> 00:03:51,568
+„Ab dem 1. November werden die USA einen Zoll von 100 % auf China erheben.“ „Zusätzlich
+
+58
+00:03:51,608 --> 00:03:54,162
+zu allen bereits geltenden Zöllen.“
+
+59
+00:03:55,062 --> 00:03:58,921
+Hier zwei Dinge auseinanderhalten. Was aufgezeichnet ist. Und was gezählt wurde.
+
+60
+00:03:59,620 --> 00:04:03,795
+Die Einzahlung ist on-chain. Die Lücke von einer Minute ist die Zählung einer Firma.
+
+61
+00:04:04,995 --> 00:04:08,826
+Bitcoin stürzt ab. Innerhalb von 30 Minuten ist das Schlimmste passiert.
+
+62
+00:04:09,426 --> 00:04:14,051
+Wer sich Geld geliehen hatte, um auf steigende Preise zu wetten, bekommt dasselbe: Liquidation.
+
+63
+00:04:14,091 --> 00:04:17,312
+Die Börse schließt die Position und behält die Sicherheit.
+
+64
+00:04:18,012 --> 00:04:20,425
+Dann, um 21:18, versagt etwas anderes.
+
+65
+00:04:20,465 --> 00:04:25,795
+Bei Binance verlangsamt sich das System für Umbuchungen zwischen eigenen Konten.
+
+66
+00:04:25,835 --> 00:04:26,830
+33 Minuten lang.
+
+67
+00:04:27,430 --> 00:04:29,986
+Manche Nutzer öffnen die App und sehen einen Saldo von null.
+
+68
+00:04:30,785 --> 00:04:34,952
+Um 21:36 der zweite Ausfall. Der, um den es in der Mitteilung ging.
+
+69
+00:04:35,552 --> 00:04:38,865
+Auf Binance fällt USDe auf etwa 65 Cent.
+
+70
+00:04:38,905 --> 00:04:41,930
+Auf anderen Plattformen bleibt er nahe 1 Dollar.
+
+71
+00:04:42,530 --> 00:04:47,203
+Wrapped Beacon Ether, das Ether folgen sollte, notiert bis auf 430 Dollar.
+
+72
+00:04:47,803 --> 00:04:52,332
+Konten mit diesen Token als Sicherheit wirken also auf dem Papier fast leer.
+
+73
+00:04:52,372 --> 00:04:54,235
+Und die Maschine verkauft sie glatt.
+
+74
+00:04:54,935 --> 00:04:58,251
+Eine Münze, Cosmos, zeigt kurz einen Preis nahe null.
+
+75
+00:04:58,951 --> 00:05:00,968
+Bei Hyperliquid fiel nichts aus.
+
+76
+00:05:01,008 --> 00:05:03,969
+Sein Mitgründer meldete volle Verfügbarkeit und null faule Schulden.
+
+77
+00:05:04,009 --> 00:05:06,415
+Aber zum ersten Mal seit über 2 Jahren
+
+78
+00:05:06,455 --> 00:05:10,012
+musste die Börse Gewinnerpositionen schließen, um die Verlierer zu decken.
+
+79
+00:05:11,012 --> 00:05:13,348
+Nichts wurde gehackt. Kein Schlüssel wurde gestohlen.
+
+80
+00:05:13,947 --> 00:05:15,929
+Die Börse glaubte ihrem eigenen Orderbuch.
+
+81
+00:05:16,930 --> 00:05:21,289
+In 24 Stunden werden Positionen über 19 Milliarden Dollar zwangsweise geschlossen.
+
+82
+00:05:21,329 --> 00:05:24,564
+Der größte solche Tag aller Zeiten, laut CoinGlass-Daten.
+
+83
+00:05:26,864 --> 00:05:28,910
+Rund 1,6 Millionen Konten.
+
+84
+00:05:29,710 --> 00:05:32,895
+Stunden zuvor hatte ein Konto auf der anderen Seite gestanden.
+
+85
+00:05:35,595 --> 00:05:37,039
+Und das Konto vom Donnerstag?
+
+86
+00:05:37,739 --> 00:05:40,900
+Um 22:32 in jener Nacht beginnt es abzuheben.
+
+87
+00:05:41,600 --> 00:05:46,407
+9.999.999 Dollar.
+
+88
+00:05:49,107 --> 00:05:53,314
+Dann wieder. Und wieder. 15-mal in 94 Sekunden.
+
+89
+00:05:54,114 --> 00:05:59,257
+Knapp 150 Millionen Dollar. 1 Stunde und 42 Minuten nach dem Post.
+
+90
+00:06:00,157 --> 00:06:04,086
+Schätzungen des Gewinns reichen von 150 bis 200 Millionen Dollar,
+
+91
+00:06:04,126 --> 00:06:05,727
+je nachdem, wer zählte.
+
+92
+00:06:06,627 --> 00:06:07,406
+Wer war es also?
+
+93
+00:06:11,406 --> 00:06:15,896
+Binnen eines Tages veröffentlichte ein On-Chain-Forscher namens Eye eine mutmaßliche Identität.
+
+94
+00:06:15,936 --> 00:06:18,257
+Garrett Jin, ein ehemaliger Börsenmanager.
+
+95
+00:06:18,956 --> 00:06:23,271
+Jin antwortete öffentlich. „Der Fonds gehört nicht mir“, schrieb er. „Er gehört meinen Kunden.“
+
+96
+00:06:23,971 --> 00:06:25,748
+Er nannte den Short eine Teilabsicherung.
+
+97
+00:06:25,788 --> 00:06:29,887
+Und er schrieb, seine Firma könne nicht vorhersagen, wann der Präsident gegen China
+
+98
+00:06:29,927 --> 00:06:30,527
+zurückschlägt.
+
+99
+00:06:30,930 --> 00:06:35,447
+Drei Tage nach dem ersten Thread schrieb Eye, Jin sei wohl nur ein Strohmann.
+
+100
+00:06:35,487 --> 00:06:36,969
+Die Quellen waren anonym.
+
+101
+00:06:37,669 --> 00:06:39,261
+Das beweist gar nichts.
+
+102
+00:06:39,301 --> 00:06:41,204
+Andere Forscher bezweifelten die Verbindung.
+
+103
+00:06:41,904 --> 00:06:45,030
+Und Galaxy Research, die Firma, die die Minuten zählte,
+
+104
+00:06:45,070 --> 00:06:48,063
+schrieb, sie könne die Insider-Geschichte nicht beweisen.
+
+105
+00:06:48,963 --> 00:06:52,157
+Ein Short vor schlechten Nachrichten ist für sich genommen kein Verbrechen.
+
+106
+00:06:52,857 --> 00:06:55,837
+China hatte am Vortag neue Exportkontrollen angekündigt.
+
+107
+00:06:55,877 --> 00:07:00,051
+Der erste Zoll-Post war fast sechs Stunden öffentlich. Jeder konnte ihn lesen.
+
+108
+00:07:03,651 --> 00:07:09,133
+Binance zahlte. Über 328 Millionen Dollar an Nutzer, die von den kaputten Preisen getroffen wurden.
+
+109
+00:07:09,732 --> 00:07:14,649
+Außerdem kündigte es ein Hilfsprogramm über 300 Millionen und 100 Millionen an Krediten an.
+
+110
+00:07:15,349 --> 00:07:20,480
+Und es zog die Korrektur vor. Vom 14. auf den 11. Den Tag nach dem Crash.
+
+111
+00:07:21,180 --> 00:07:23,107
+Doch im eigenen Bericht, Monate später,
+
+112
+00:07:23,147 --> 00:07:26,058
+sagte Binance, die zwei Ausfälle hätten den Crash nicht verursacht.
+
+113
+00:07:26,098 --> 00:07:30,470
+Rund drei Viertel der Liquidationen kamen laut Binance, bevor die Preise brachen.
+
+114
+00:07:31,170 --> 00:07:32,723
+Konkurrierende Börsen bestreiten das.
+
+115
+00:07:32,763 --> 00:07:36,224
+Zum Zeitpunkt dieses Videos ist der Streit weiter offen.
+
+116
+00:07:40,224 --> 00:07:43,985
+29. September 2026. Fast ein Jahr später.
+
+117
+00:07:44,585 --> 00:07:47,558
+James Comer, Vorsitzender des Aufsichtsausschusses im Repräsentantenhaus,
+
+118
+00:07:47,598 --> 00:07:49,790
+schreibt an den Mitgründer von Hyperliquid.
+
+119
+00:07:50,490 --> 00:07:55,450
+Er beschreibt einen großen Short vor einer noch nicht öffentlichen Zollentscheidung.
+
+120
+00:07:56,050 --> 00:08:00,686
+Er nennt den Trade „präzise auf eine nicht öffentliche Regierungsentscheidung abgestimmt“.
+
+121
+00:08:01,385 --> 00:08:05,722
+Der Brief nennt keinen Trader. Er wirft Hyperliquid kein Fehlverhalten vor.
+
+122
+00:08:05,762 --> 00:08:07,951
+Er verlangt Unterlagen bis zum 13. Oktober.
+
+123
+00:08:08,751 --> 00:08:12,138
+Zum Zeitpunkt dieses Videos gibt es keine öffentliche Antwort.
+
+124
+00:08:13,038 --> 00:08:16,627
+Bei den Wahlen im November ging das Repräsentantenhaus an die Demokraten.
+
+125
+00:08:16,667 --> 00:08:18,935
+Der Ausschuss bekommt im Januar einen neuen Chef.
+
+126
+00:08:19,735 --> 00:08:22,096
+Ob jemand weiter fragt, wissen wir nicht.
+
+127
+00:08:24,797 --> 00:08:26,433
+Das also sagt das Register.
+
+128
+00:08:27,132 --> 00:08:29,870
+80 Millionen rein. An einem Donnerstagnachmittag.
+
+129
+00:08:30,571 --> 00:08:33,804
+150 Millionen raus. In einer Freitagnacht.
+
+130
+00:08:34,503 --> 00:08:38,726
+15 Abhebungen. Jede einen einzigen Dollar unter 10 Millionen.
+
+131
+00:08:39,526 --> 00:08:41,982
+Und eine Adresse, die immer noch keinen Namen hat.
+
+132
+00:08:42,982 --> 00:08:45,701
+Ändert sich das, aktualisieren wir die Beschreibung unten.
+
+133
+00:08:46,701 --> 00:08:49,114
+Ich bin Thomas Archer. Das ist Siphon Files.

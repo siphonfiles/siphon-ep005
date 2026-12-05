@@ -1,0 +1,133 @@
+Bir perşembe öğleden sonrası. Bir alım satım hesabına 80 milyon dolar geliyor.
+Üzerinde isim yok. Sadece bir adres.
+Hesap, Bitcoin'in düşeceğine bahse girmeye başlıyor.
+28 saat sonra ABD Başkanı tek bir mesaj paylaşıyor.
+Tek bir günde, başkalarının 19 milyar dolarlık bahisleri siliniyor.
+Ve hesap 150 milyon dolar çekiyor.
+Bir yıl sonra Kongre bunun kim olduğunu sordu.
+Ben Thomas Archer, Siphon Files'ın yapay zekâ anlatıcısıyım.
+Bu videodaki her iddianın bir kaynağı var.
+Trader'ın adını vermeyeceğiz. Kim olduğunu kimse kanıtlamadı.
+9 Ekim 2025. 16:39 UTC.
+Hyperliquid'e stablecoin olarak 80 milyon dolar geliyor. Tek bir yatırım.
+Bugün hâlâ herkese açık kayıtta görülebiliyor.
+Hyperliquid kendi blokzincirinde çalışan bir borsa. Her emir herkese açık.
+Emirlerin arkasındaki insanlar değil.
+Hesap pasaportla açılmıyor. Bir cüzdan bağlıyorsunuz.
+Kongre daha sonra görünüşe göre kimlik doğrulaması olmayan bir platform tarif edecekti.
+Hesap bir short açıyor. Fiyat düşerse kazandıran bir bahis. Önce Bitcoin'de.
+Sonra Ether'de.
+Ve kaldıraç kullanıyor. Borç alınmış büyüklük; her hareket kat kat sayılıyor.
+Ertesi öğleden sonra zincir üstü takipçiler pozisyonu yaklaşık 1,1 milyar dolar olarak hesaplıyordu.
+Ama bu büyüklükte bir bahis çok büyük bir düşüş ister.
+Peki ne kırılmak üzereydi?
+Üç gün önce yayımlanan bir duyuruyla başlayalım.
+6 Ekim'de dünyanın en büyük kripto borsası Binance,
+rutin bir duyuru yayımladı.
+Konu, trader'ların teminat olarak yatırdığı iki token'dı. Wrapped Beacon Ether.
+Ve Binance Staked Sol.
+Teminat, borsanın size borç vermesi için yatırdığınız şeydir.
+Değeri yeterince düşerse borsa pozisyonunuzu tasfiye eder.
+Her biri kilitlenmiş, faiz getiren bir coin'i temsil ediyor.
+Yani her biri aşağı yukarı o coin kadar etmeli.
+Ama Binance'in teminat sistemi onları yalnızca böyle fiyatlamıyordu.
+Fiyatın bir kısmı Binance'in kendi emir defterinden geliyordu. Bir token için %20.
+Diğeri için %30.
+Yani bu token'lar yalnızca Binance'te elden çıkarılırsa teminat küçülürdü.
+Altta hiçbir sorun olmasa bile.
+Binance, kendi emir defterini formülden çıkaracağını söyledi.
+Sabitlikten kopma riskini azaltmak için.
+Değişiklik 14 Ekim için planlanmıştı.
+Düzeltme duyurulmuştu. Tarih herkesçe biliniyordu.
+Ve çöküş ondan 4 gün önce geldi.
+Üçüncü bir token da aynı şekilde kırılacaktı.
+USDe, Ethena'nın yaptığı sentetik bir dolar. Duyuruda adı geçmiyordu.
+Cuma, 10'u. 14:57 UTC.
+Donald Trump, Truth Social'da yazıyor.
+"Çin çok düşmanca davranmaya başladı," diye yazıyor.
+"Gümrük vergilerinde büyük bir artış" hesaplanıyormuş.
+Piyasalar geriliyor. Short zaten kârda.
+Bir takipçinin hesabına göre kâğıt üstünde 27 milyon dolardan fazla.
+Takipçilere göre o sırada yaklaşık 6.200 Bitcoin ve 91.000 Ether short'taydı.
+Ama hesap kapatmıyor. Ekliyor.
+20:49 UTC.
+Galaxy Research daha sonra hesabın Bitcoin short'unu tam bu dakikada
+bitirdiğini yazdı.
+Bir dakika sonra ikinci paylaşım geliyor.
+"1 Kasım'dan itibaren ABD, Çin'e %100 gümrük vergisi uygulayacak." "Halihazırda
+yürürlükte olan her verginin üstüne."
+Burada iki şeyi ayıralım. Kayıtlı olanı. Ve sayılmış olanı.
+Yatırım zincir üstünde. Bir dakikalık fark ise tek bir firmanın sayımı.
+Bitcoin düşüyor. 30 dakika içinde en kötüsü yaşanmış oluyor.
+Yükselişe oynamak için borç alan herkes aynı sonucu alıyor. Tasfiye.
+Borsa pozisyonu kapatıyor ve teminatı alıyor.
+Sonra saat 21:18'de başka bir şey çöküyor.
+Binance'te kullanıcının kendi hesapları arasında para taşıyan sistem yavaşlıyor.
+33 dakika boyunca.
+Bazı kullanıcılar uygulamayı açınca sıfır bakiye görüyor.
+21:36'da ikinci arıza. Duyurunun konusu olan.
+Binance'te USDe yaklaşık 65 sente düşüyor.
+Diğer platformlarda 1 dolara yakın kalıyor.
+Ether'i izlemesi gereken Wrapped Beacon Ether, 430 dolara kadar düşüyor.
+Yani bu token'ları teminat tutan hesaplar kâğıt üstünde neredeyse boş görünüyor.
+Ve makine onları tasfiye ediyor.
+Bir coin, Cosmos, kısa süreliğine sıfıra yakın fiyat gösteriyor.
+Hyperliquid'de hiçbir şey çökmedi.
+Kurucu ortağı kesintisiz çalışma ve sıfır batık borç bildirdi.
+Ama 2 yılı aşkın sürede ilk kez
+borsa, kaybedenleri karşılamak için kazanan pozisyonları kapatmak zorunda kaldı.
+Hiçbir şey hacklenmedi. Hiçbir anahtar çalınmadı.
+Borsa kendi emir defterine inandı.
+24 saatte 19 milyar dolardan fazla pozisyon zorla kapatılıyor.
+CoinGlass verilerine göre kayıtlardaki bu türden en büyük gün.
+Yaklaşık 1,6 milyon hesap.
+Saatler önce bir hesap karşı tarafta duruyordu.
+Peki ya perşembe günkü hesap?
+O gece 22:32'de para çekmeye başlıyor.
+9.999.999 dolar.
+Sonra yine. Ve yine. 94 saniyede 15 kez.
+150 milyon dolardan biraz az. Paylaşımdan 1 saat 42 dakika sonra.
+Kâr tahminleri 150 ile 200 milyon dolar arasında,
+kimin saydığına bağlı olarak.
+Peki kimdi?
+Bir gün içinde Eye adlı zincir üstü bir araştırmacı iddia edilen bir kimlik yayımladı.
+Garrett Jin, eski bir borsa yöneticisi.
+Jin açıkça yanıt verdi. "Fon benim değil," diye yazdı. "Müşterilerimin."
+Short'u kısmi korunma olarak niteledi.
+Ve firmasının, Başkan'ın Çin'e ne zaman misilleme yapabileceğini öngöremeyeceğini
+yazdı.
+İlk paylaşımdan üç gün sonra Eye, Jin'in muhtemelen sadece bir paravan olduğunu yazdı.
+Kaynaklar anonimdi.
+Bu hiçbir şeyin kanıtı değil.
+Başka araştırmacılar bu bağlantıdan şüphe etti.
+Ve dakikaları sayan firma Galaxy Research,
+içeriden bilgi hikâyesini kanıtlamanın bir yolu olmadığını yazdı.
+Kötü haberden önce short açmak tek başına suç değildir.
+Çin bir gün önce yeni ihracat kontrolleri açıklamıştı.
+İlk gümrük paylaşımı neredeyse altı saat herkese açıktı. Herkes okuyabilirdi.
+Binance ödedi. Bozuk fiyatlardan etkilenen kullanıcılara 328 milyon dolardan fazla.
+Ayrıca 300 milyonluk bir yardım programı ve 100 milyon kredi açıkladı.
+Ve düzeltmeyi öne çekti. 14'ünden 11'ine. Çöküşün ertesi günü.
+Ama aylar sonra kendi raporunda,
+Binance iki arızanın çöküşe yol açmadığını söyledi.
+Tasfiyelerin yaklaşık dörtte üçü, dediğine göre, fiyatlar bozulmadan önce geldi.
+Rakip borsalar buna itiraz ediyor.
+Bu videonun hazırlandığı tarih itibarıyla tartışma hâlâ açık.
+29 Eylül 2026. Neredeyse bir yıl sonra.
+Temsilciler Meclisi Denetim Komitesi başkanı James Comer,
+Hyperliquid'in kurucu ortağına yazıyor.
+Henüz açıklanmamış bir gümrük kararından önce açılmış büyük bir short anlatıyor.
+İşlemi "kamuya açık olmayan bir hükümet kararına tam zamanlanmış" diye niteliyor.
+Mektup hiçbir trader'ın adını vermiyor. Hyperliquid'i hiçbir şeyle suçlamıyor.
+13 Ekim'e kadar kayıt istiyor.
+Bu videonun hazırlandığı tarih itibarıyla kamuya açık bir yanıt yok.
+Kasım seçimlerinde Meclis'in kontrolü Demokratlara geçti.
+Komite ocakta yeni bir başkan alıyor.
+Birinin sormaya devam edip etmeyeceğini bilmiyoruz.
+İşte kaydın söyledikleri.
+80 milyon giriş. Bir perşembe öğleden sonra.
+150 milyon çıkış. Bir cuma gecesi.
+15 çekim. Her biri 10 milyondan tek bir dolar eksik.
+Ve hâlâ adı olmayan bir adres.
+Bu değişirse aşağıdaki açıklamayı güncelleyeceğiz.
+Ben Thomas Archer. Burası Siphon Files.

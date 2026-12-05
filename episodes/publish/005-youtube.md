@@ -9,6 +9,7 @@ Video: Release `ep005-render-N` from `render-ep005.yml` (scale 1 = 1080p + 720p 
 | Thumbnail options (1280x720) | `thumbnails/ep005/` (A: "$150M OUT / 15 × $9,999,999", B: "$80M IN / $150M OUT / NO NAME", C: "SHORTED 28 HOURS BEFORE"), made by `thumbs-ep005.yml` with Anton |
 | Description | `episodes/publish/005-description.txt` |
 | English captions | `episodes/publish/005-captions-en.srt` (`scripts/make_captions_ep005.py`) |
+| Captions in 14 languages | `episodes/publish/captions005/005-captions-<lang>.srt` (ro, es, pt-BR, de, fr, it, pl, tr, ru, id, vi, hi, ja, ko; built and checked with `scripts/build_captions_ep005.py`) |
 
 ## Title options (the owner chooses; simple, case name in the title, no "Inside…")
 1. **The Hyperliquid Whale Who Shorted Before Trump's Tariff Post** (recommended: "Hyperliquid whale" is what people search for the case; every word is a recorded fact)
@@ -36,5 +37,5 @@ Editorial check on the titles: none states insider trading or names anyone. "Bef
 - **On the morning of publication:** re-check the dated facts: any identification or charges, a Hyperliquid reply to the Oversight letter, the new committee chair, the Binance/OKX dispute. Update STATUS if anything changed.
 
 ## Still to do
-- Captions in 14 languages (ro, es, pt-BR, de, fr, it, pl, tr, ru, id, vi, hi, ja, ko) after the final render; translated titles after the title is chosen.
-- ASR on the final mix (two models) and the chapter times on the final render.
+- Translated titles after the title is chosen.
+- Done 5 Dec: captions in 14 languages; ASR on the final mix (large-v3 + medium.en: only numerals/spelling differences); chapter times checked on render-6.

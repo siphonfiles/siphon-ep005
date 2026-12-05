@@ -1,0 +1,133 @@
+Kamis sore. 80 juta dolar masuk ke sebuah akun trading.
+Tidak ada nama di sana. Hanya sebuah alamat.
+Akun itu mulai bertaruh bahwa Bitcoin akan turun.
+28 jam kemudian, Presiden Amerika Serikat memposting satu pesan.
+Dalam satu hari, taruhan orang lain senilai 19 miliar dolar lenyap.
+Dan akun itu menarik 150 juta dolar.
+Setahun kemudian, Kongres bertanya siapa dia.
+Saya Thomas Archer, narator AI Siphon Files.
+Setiap klaim dalam video ini disertai sumber.
+Kami tak akan menyebut nama trader-nya. Belum terbukti siapa dia.
+9 Oktober 2025. 16:39 UTC.
+80 juta dolar dalam stablecoin masuk ke Hyperliquid. Satu deposit.
+Sampai hari ini masih bisa dilihat di buku besar publik.
+Hyperliquid adalah bursa yang berjalan di blockchain-nya sendiri. Setiap order bersifat publik.
+Orang di balik order itu tidak.
+Anda tidak membuka akun dengan paspor. Anda menghubungkan dompet.
+Kongres kemudian menggambarkan platform yang tampaknya tanpa verifikasi identitas.
+Akun itu membuka short. Taruhan yang untung jika harga turun. Pertama di Bitcoin.
+Lalu di Ether.
+Dan memakai leverage. Ukuran pinjaman, jadi setiap gerakan dihitung berlipat-lipat.
+Sore berikutnya, pelacak on-chain menaksir posisinya sekitar 1,1 miliar dolar.
+Tapi taruhan sebesar itu butuh kejatuhan yang sangat besar.
+Jadi, apa yang hampir patah?
+Mulai dari sebuah pengumuman tiga hari sebelumnya.
+Pada 6 Oktober, Binance, bursa kripto terbesar di dunia,
+menerbitkan pengumuman rutin.
+Isinya tentang dua token yang dipakai trader sebagai jaminan. Wrapped Beacon Ether.
+Dan Binance Staked Sol.
+Jaminan adalah yang Anda setor agar bursa mau meminjamkan.
+Jika nilainya turun cukup jauh, bursa melikuidasi Anda.
+Masing-masing mewakili koin yang dikunci dan menghasilkan bunga.
+Jadi masing-masing semestinya senilai kira-kira koin itu.
+Tapi sistem margin Binance tidak hanya menilainya dengan cara itu.
+Sebagian harga berasal dari order book Binance sendiri. 20% untuk satu token.
+30% untuk yang lain.
+Jadi jika token itu dijual besar-besaran hanya di Binance, jaminannya menyusut.
+Meski tidak ada yang salah di dasarnya.
+Binance bilang akan menghapus order book-nya sendiri dari rumus.
+Untuk menekan risiko depeg.
+Perubahan itu dijadwalkan pada 14 Oktober.
+Perbaikannya sudah diumumkan. Tanggalnya publik.
+Dan kejatuhan datang 4 hari sebelumnya.
+Token ketiga akan patah dengan cara yang sama.
+USDe, dolar sintetis buatan Ethena. Pengumuman itu tidak menyebutnya.
+Jumat tanggal 10. 14:57 UTC.
+Donald Trump memposting di Truth Social.
+"Tiongkok menjadi sangat bermusuhan," tulisnya.
+"Kenaikan tarif besar-besaran" sedang dihitung.
+Pasar turun. Short itu sudah untung.
+Lebih dari 27 juta dolar di atas kertas, menurut hitungan satu pelacak.
+Saat itu, kata para pelacak, posisinya short sekitar 6.200 Bitcoin dan 91.000 Ether.
+Tapi akun itu tidak menutup. Ia menambah.
+20:49 UTC.
+Galaxy Research kemudian menulis bahwa akun itu selesai membangun short Bitcoin-nya tepat
+pada menit ini.
+Semenit kemudian, posting kedua muncul.
+"Mulai 1 November, Amerika Serikat akan mengenakan tarif 100% atas Tiongkok." "Di atas
+tarif apa pun yang sudah berlaku."
+Di sini, pisahkan dua hal. Apa yang tercatat. Dan apa yang dihitung.
+Depositnya on-chain. Selisih satu menit itu hitungan satu perusahaan.
+Bitcoin anjlok. Dalam 30 menit, yang terburuk sudah terjadi.
+Semua yang meminjam untuk bertaruh harga naik mendapat hasil sama. Likuidasi.
+Bursa menutup posisi dan menyimpan jaminannya.
+Lalu, pukul 21:18, ada hal lain yang gagal.
+Di Binance, sistem pemindahan dana antar-akun milik pengguna yang sama melambat.
+Selama 33 menit.
+Sebagian pengguna membuka aplikasi dan melihat saldo nol.
+Pukul 21:36, kegagalan kedua. Yang dibahas pengumuman itu.
+Di Binance, USDe turun ke sekitar 65 sen.
+Di platform lain, tetap dekat 1 dolar.
+Wrapped Beacon Ether, yang seharusnya mengikuti Ether, sempat tercatat serendah 430 dolar.
+Jadi akun yang memegang token itu sebagai jaminan tampak, di atas kertas, hampir kosong.
+Dan mesin itu melikuidasinya.
+Satu koin, Cosmos, sesaat menunjukkan harga mendekati nol.
+Di Hyperliquid, tidak ada yang mati.
+Salah satu pendirinya melaporkan uptime penuh dan nol utang macet.
+Tapi untuk pertama kalinya dalam lebih dari 2 tahun,
+bursa itu harus menutup posisi yang menang untuk menutup kerugian yang kalah.
+Tidak ada yang diretas. Tidak ada kunci yang dicuri.
+Bursa itu memercayai order book-nya sendiri.
+Dalam 24 jam, posisi senilai lebih dari 19 miliar dolar ditutup paksa.
+Hari terbesar semacam itu dalam catatan, menurut data CoinGlass.
+Sekitar 1,6 juta akun.
+Beberapa jam sebelumnya, satu akun berdiri di sisi seberang.
+Lalu akun dari hari Kamis?
+Pukul 22:32 malam itu, ia mulai menarik dana.
+9.999.999 dolar.
+Lalu lagi. Dan lagi. 15 kali dalam 94 detik.
+Sedikit di bawah 150 juta dolar. 1 jam 42 menit setelah posting.
+Perkiraan keuntungannya antara 150 sampai 200 juta dolar,
+tergantung siapa yang menghitung.
+Jadi siapa dia?
+Dalam sehari, peneliti on-chain yang dikenal sebagai Eye menerbitkan dugaan identitas.
+Garrett Jin, mantan eksekutif bursa.
+Jin menjawab secara publik. "Dananya bukan milik saya," tulisnya. "Itu milik klien saya."
+Ia menyebut short itu lindung nilai parsial.
+Dan ia menulis bahwa perusahaannya tidak bisa memprediksi kapan Presiden akan membalas
+Tiongkok.
+Tiga hari setelah thread pertama, Eye menulis bahwa Jin mungkin hanya orang depan.
+Sumbernya anonim.
+Itu bukan bukti apa pun.
+Peneliti lain meragukan kaitannya.
+Dan Galaxy Research, perusahaan yang menghitung menitnya,
+menulis bahwa mereka tak bisa membuktikan cerita orang dalam.
+Short sebelum kabar buruk, dengan sendirinya, bukan kejahatan.
+Tiongkok telah mengumumkan kontrol ekspor baru sehari sebelumnya.
+Posting tarif pertama sudah publik hampir enam jam. Siapa pun bisa membacanya.
+Binance membayar. Lebih dari 328 juta dolar kepada pengguna yang terkena harga rusak.
+Ia juga mengumumkan program bantuan 300 juta dolar dan pinjaman 100 juta.
+Dan memajukan perbaikannya. Dari tanggal 14 ke 11. Sehari setelah kejatuhan.
+Tapi dalam laporannya, berbulan-bulan kemudian,
+Binance menyatakan dua kegagalan itu bukan penyebab kejatuhan.
+Sekitar tiga perempat likuidasi, katanya, terjadi sebelum harga rusak.
+Bursa pesaing membantahnya.
+Per tanggal video ini dibuat, perdebatannya masih terbuka.
+29 September 2026. Hampir setahun kemudian.
+James Comer, ketua Komite Pengawasan DPR AS,
+menyurati salah satu pendiri Hyperliquid.
+Ia menggambarkan short besar, dipasang sebelum keputusan tarif yang belum publik.
+Ia menyebut transaksi itu "tepat waktunya dengan keputusan pemerintah yang belum publik".
+Surat itu tidak menyebut nama trader. Tidak menuduh Hyperliquid berbuat salah.
+Surat itu meminta catatan paling lambat 13 Oktober.
+Per tanggal video ini dibuat, belum ada balasan publik.
+Dalam pemilu November, kendali DPR beralih ke Demokrat.
+Komite itu mendapat ketua baru pada Januari.
+Apakah ada yang terus bertanya, kami tidak tahu.
+Jadi, inilah kata buku besar.
+80 juta masuk. Pada Kamis sore.
+150 juta keluar. Pada Jumat malam.
+15 penarikan. Masing-masing kurang satu dolar dari 10 juta.
+Dan sebuah alamat yang masih tanpa nama.
+Jika itu berubah, kami akan memperbarui deskripsi di bawah.
+Saya Thomas Archer. Ini Siphon Files.

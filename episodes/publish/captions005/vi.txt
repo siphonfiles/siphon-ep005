@@ -1,0 +1,133 @@
+Một buổi chiều thứ Năm. 80 triệu đô la đổ vào một tài khoản giao dịch.
+Không có tên nào trên đó. Chỉ một địa chỉ.
+Tài khoản bắt đầu đặt cược rằng Bitcoin sẽ giảm.
+28 giờ sau, Tổng thống Mỹ đăng một thông điệp duy nhất.
+Chỉ trong một ngày, 19 tỷ đô la cược của người khác bị xóa sạch.
+Và tài khoản rút ra 150 triệu đô la.
+Một năm sau, Quốc hội hỏi đó là ai.
+Tôi là Thomas Archer, người dẫn chuyện AI của Siphon Files.
+Mọi khẳng định trong video này đều có nguồn.
+Chúng tôi sẽ không nêu tên trader. Chưa ai chứng minh được đó là ai.
+9 tháng 10 năm 2025. 16:39 UTC.
+80 triệu đô la stablecoin đến Hyperliquid. Một lần nạp.
+Ngày nay vẫn còn thấy nó trên sổ cái công khai.
+Hyperliquid là sàn chạy trên blockchain riêng. Mọi lệnh đều công khai.
+Những người đứng sau lệnh thì không.
+Bạn không mở tài khoản bằng hộ chiếu. Bạn kết nối ví.
+Quốc hội sau này mô tả một nền tảng dường như không xác minh danh tính.
+Tài khoản mở một vị thế short. Cược thắng nếu giá giảm. Trước tiên với Bitcoin.
+Rồi với Ether.
+Và dùng đòn bẩy. Quy mô đi vay, nên mỗi biến động được nhân lên nhiều lần.
+Chiều hôm sau, các bên theo dõi on-chain ước tính vị thế khoảng 1,1 tỷ đô la.
+Nhưng một vụ cược cỡ đó cần một cú rơi rất lớn.
+Vậy điều gì sắp vỡ?
+Hãy bắt đầu từ một thông báo đăng ba ngày trước đó.
+Ngày 6 tháng 10, Binance, sàn crypto lớn nhất thế giới,
+đăng một thông báo thường lệ.
+Nó nói về hai token mà trader dùng làm tài sản thế chấp. Wrapped Beacon Ether.
+Và Binance Staked Sol.
+Thế chấp là thứ bạn đặt xuống để sàn cho bạn vay.
+Nếu giá trị của nó giảm đủ sâu, sàn sẽ thanh lý bạn.
+Mỗi token đại diện cho một đồng coin bị khóa, sinh lãi.
+Nên mỗi token lẽ ra phải đáng giá xấp xỉ đồng coin đó.
+Nhưng hệ thống ký quỹ của Binance không chỉ định giá theo cách đó.
+Một phần giá đến từ sổ lệnh riêng của Binance. 20% cho một token.
+30% cho token kia.
+Nên nếu các token đó bị bán tháo chỉ trên Binance, tài sản thế chấp sẽ teo lại.
+Dù bên dưới không có gì sai.
+Binance nói sẽ bỏ sổ lệnh của chính mình khỏi công thức.
+Để giảm thiểu rủi ro mất neo giá.
+Thay đổi được lên lịch vào 14 tháng 10.
+Bản sửa đã được công bố. Ngày đã công khai.
+Và cú sập đến trước đó 4 ngày.
+Một token thứ ba cũng sẽ vỡ theo cùng cách.
+USDe, một đồng đô la tổng hợp do Ethena tạo ra. Thông báo không nhắc tới nó.
+Thứ Sáu, ngày 10. 14:57 UTC.
+Donald Trump đăng bài trên Truth Social.
+"Trung Quốc đang trở nên rất thù địch," ông viết.
+"Một đợt tăng thuế quan lớn" đang được tính toán.
+Thị trường giảm. Vị thế short đã có lãi.
+Hơn 27 triệu đô la trên giấy, theo số liệu của một bên theo dõi.
+Lúc đó, theo các bên theo dõi, nó short khoảng 6.200 Bitcoin và 91.000 Ether.
+Nhưng tài khoản không đóng. Nó tăng thêm.
+20:49 UTC.
+Galaxy Research sau đó viết rằng tài khoản đã hoàn tất vị thế short Bitcoin
+đúng vào phút này.
+Một phút sau, bài đăng thứ hai xuất hiện.
+"Từ 1 tháng 11, Hoa Kỳ sẽ áp thuế 100% lên Trung Quốc." "Cộng thêm
+mọi mức thuế đang áp dụng."
+Ở đây, hãy tách hai điều. Điều được ghi lại. Và điều được đếm.
+Lần nạp nằm on-chain. Khoảng cách một phút là con số của một công ty.
+Bitcoin lao dốc. Trong 30 phút, điều tệ nhất đã xảy ra.
+Ai đã vay để cược giá tăng đều nhận cùng kết quả. Thanh lý.
+Sàn đóng vị thế và giữ lại tài sản thế chấp.
+Rồi, lúc 21:18, một thứ khác hỏng.
+Trên Binance, hệ thống chuyển tiền giữa các tài khoản của cùng người dùng chậm lại.
+Suốt 33 phút.
+Một số người mở ứng dụng và thấy số dư bằng không.
+Lúc 21:36, sự cố thứ hai. Sự cố mà thông báo nói tới.
+Trên Binance, USDe rơi xuống khoảng 65 xu.
+Trên các nền tảng khác, nó vẫn gần 1 đô la.
+Wrapped Beacon Ether, lẽ ra bám theo Ether, có lúc xuống còn 430 đô la.
+Nên các tài khoản thế chấp bằng những token đó, trên giấy, gần như trống rỗng.
+Và cỗ máy thanh lý chúng.
+Một đồng coin, Cosmos, thoáng hiện giá gần bằng không.
+Trên Hyperliquid, không có gì sập.
+Đồng sáng lập báo cáo hoạt động liên tục và không có nợ xấu.
+Nhưng lần đầu tiên trong hơn 2 năm,
+sàn phải đóng vị thế thắng để bù cho bên thua.
+Không có gì bị hack. Không khóa nào bị đánh cắp.
+Sàn đã tin vào sổ lệnh của chính mình.
+Trong 24 giờ, hơn 19 tỷ đô la vị thế bị đóng cưỡng bức.
+Ngày lớn nhất như vậy từng được ghi nhận, theo dữ liệu CoinGlass.
+Khoảng 1,6 triệu tài khoản.
+Vài giờ trước, một tài khoản đã đứng ở phía bên kia.
+Còn tài khoản hôm thứ Năm?
+Lúc 22:32 đêm đó, nó bắt đầu rút tiền.
+9.999.999 đô la.
+Rồi lại nữa. Và lại nữa. 15 lần trong 94 giây.
+Gần 150 triệu đô la. 1 giờ 42 phút sau bài đăng.
+Ước tính lợi nhuận từ 150 đến 200 triệu đô la,
+tùy ai là người đếm.
+Vậy đó là ai?
+Trong một ngày, một nhà nghiên cứu on-chain tên Eye công bố một danh tính bị cho là của người đó.
+Garrett Jin, cựu lãnh đạo một sàn giao dịch.
+Jin trả lời công khai. "Quỹ không phải của tôi," ông viết. "Mà của khách hàng tôi."
+Ông gọi vị thế short là phòng hộ một phần.
+Và ông viết rằng công ty ông không thể dự đoán khi nào Tổng thống có thể trả đũa
+Trung Quốc.
+Ba ngày sau chuỗi bài đầu, Eye viết rằng Jin có lẽ chỉ là người đứng tên.
+Các nguồn đều ẩn danh.
+Điều đó không chứng minh gì cả.
+Các nhà nghiên cứu khác nghi ngờ mối liên hệ.
+Và Galaxy Research, công ty đã đếm từng phút,
+viết rằng họ không có cách nào chứng minh chuyện nội gián.
+Short trước tin xấu, tự nó, không phải là tội.
+Trung Quốc đã công bố kiểm soát xuất khẩu mới một ngày trước đó.
+Bài đăng thuế quan đầu tiên công khai gần sáu giờ. Ai cũng đọc được.
+Binance đã trả. Hơn 328 triệu đô la cho người dùng bị ảnh hưởng bởi giá lỗi.
+Sàn còn công bố chương trình hỗ trợ 300 triệu và 100 triệu tiền cho vay.
+Và đẩy bản sửa lên sớm hơn. Từ ngày 14 sang ngày 11. Ngày sau cú sập.
+Nhưng trong báo cáo riêng, vài tháng sau,
+Binance nói hai sự cố không gây ra cú sập.
+Khoảng ba phần tư số vụ thanh lý, theo sàn, xảy ra trước khi giá bị lỗi.
+Các sàn đối thủ phản bác điều đó.
+Tính đến ngày làm video này, tranh cãi vẫn còn bỏ ngỏ.
+29 tháng 9 năm 2026. Gần một năm sau.
+James Comer, chủ tịch Ủy ban Giám sát Hạ viện,
+viết thư cho đồng sáng lập Hyperliquid.
+Ông mô tả một vị thế short lớn, mở trước một quyết định thuế quan chưa công khai.
+Ông gọi giao dịch là "canh thời điểm chính xác theo một quyết định không công khai của chính phủ".
+Bức thư không nêu tên trader nào. Không cáo buộc Hyperliquid làm sai.
+Thư yêu cầu hồ sơ trước 13 tháng 10.
+Tính đến ngày làm video này, chưa có phản hồi công khai.
+Trong bầu cử tháng 11, quyền kiểm soát Hạ viện chuyển sang Đảng Dân chủ.
+Ủy ban sẽ có chủ tịch mới vào tháng 1.
+Liệu có ai tiếp tục hỏi, chúng tôi không biết.
+Vậy đây là điều sổ cái cho thấy.
+80 triệu vào. Một chiều thứ Năm.
+150 triệu ra. Một đêm thứ Sáu.
+15 lần rút. Mỗi lần thiếu đúng một đô la so với 10 triệu.
+Và một địa chỉ vẫn chưa có tên.
+Nếu điều đó thay đổi, chúng tôi sẽ cập nhật phần mô tả.
+Tôi là Thomas Archer. Đây là Siphon Files.

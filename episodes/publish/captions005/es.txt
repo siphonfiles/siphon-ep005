@@ -1,0 +1,133 @@
+Un jueves por la tarde. 80 millones de dólares llegan a una cuenta de trading.
+No lleva ningún nombre. Solo una dirección.
+La cuenta empieza a apostar a que Bitcoin caerá.
+28 horas después, el presidente de Estados Unidos publica un solo mensaje.
+En un solo día, se borran 19.000 millones de dólares en apuestas ajenas.
+Y la cuenta retira 150 millones de dólares.
+Un año después, el Congreso preguntó quién era.
+Soy Thomas Archer, el narrador IA de Siphon Files.
+Cada afirmación de este video tiene una fuente.
+No diremos el nombre del trader. Nadie ha probado quién es.
+9 de octubre de 2025. 16:39 UTC.
+80 millones de dólares en stablecoins llegan a Hyperliquid. Un solo depósito.
+Todavía hoy se puede ver en el registro público.
+Hyperliquid es un exchange que funciona en su propia blockchain. Cada orden es pública.
+Las personas detrás de las órdenes, no.
+No abres una cuenta con pasaporte. Conectas una billetera.
+El Congreso describiría después una plataforma aparentemente sin verificación de identidad.
+La cuenta abre un short. Una apuesta que gana si el precio baja. Primero en Bitcoin.
+Luego en Ether.
+Y usa apalancamiento. Tamaño prestado: cada movimiento cuenta muchas veces.
+A la tarde siguiente, los rastreadores on-chain cifraban la posición en unos 1.100 millones de dólares.
+Pero una apuesta de ese tamaño necesita una caída muy grande.
+¿Qué estaba a punto de romperse?
+Empecemos por un aviso publicado tres días antes.
+El 6 de octubre, Binance, el mayor exchange cripto del mundo,
+publicó un anuncio rutinario.
+Trataba de dos tokens que los traders depositan como garantía. Wrapped Beacon Ether.
+Y Binance Staked Sol.
+La garantía es lo que pones para que el exchange te deje pedir prestado.
+Si su valor cae lo suficiente, el exchange te liquida.
+Cada uno representa una moneda bloqueada que genera intereses.
+Así que cada uno debería valer más o menos lo que esa moneda.
+Pero el sistema de margen de Binance no los valoraba solo así.
+Parte del precio venía del propio libro de órdenes de Binance. 20% para un token.
+30% para el otro.
+Así que si esos tokens se vendían en masa solo en Binance, la garantía se encogía.
+Aunque no hubiera nada mal debajo.
+Binance dijo que quitaría su propio libro de órdenes de la fórmula.
+Para minimizar el riesgo de depeg.
+El cambio estaba previsto para el 14 de octubre.
+El arreglo estaba anunciado. La fecha era pública.
+Y el desplome llegó 4 días antes.
+Un tercer token fallaría de la misma manera.
+USDe, un dólar sintético creado por Ethena. El aviso no lo mencionaba.
+Viernes 10. 14:57 UTC.
+Donald Trump publica en Truth Social.
+«China se está volviendo muy hostil», escribe.
+Se está calculando «un aumento masivo de aranceles».
+Los mercados bajan. El short ya está en ganancias.
+Más de 27 millones de dólares sobre el papel, según un rastreador.
+Para entonces, dicen los rastreadores, tenía en short unos 6.200 Bitcoin y 91.000 Ether.
+Pero la cuenta no cierra. Añade.
+20:49 UTC.
+Galaxy Research escribió después que la cuenta terminó de armar su short de Bitcoin en
+este minuto.
+Un minuto después llega la segunda publicación.
+«A partir del 1 de noviembre, Estados Unidos impondrá a China un arancel del 100%.» «Además
+de cualquier arancel ya vigente.»
+Aquí, separemos dos cosas. Lo que está registrado. Y lo que se ha contado.
+El depósito está on-chain. El minuto de diferencia es el recuento de una sola firma.
+Bitcoin cae. En 30 minutos, ya ha pasado lo peor.
+Todos los que se endeudaron para apostar al alza obtienen lo mismo. Liquidación.
+El exchange cierra la posición y se queda con la garantía.
+Luego, a las 21:18, falla otra cosa.
+En Binance, el sistema que mueve dinero entre las cuentas de un mismo usuario se ralentiza.
+Durante 33 minutos.
+Algunos usuarios abren la app y ven saldo cero.
+A las 21:36, el segundo fallo. El del aviso.
+En Binance, USDe cae a unos 65 centavos.
+En otras plataformas se mantiene cerca de 1 dólar.
+Wrapped Beacon Ether, que debería seguir a Ether, llega a marcar 430 dólares.
+Así que las cuentas con esos tokens como garantía parecen, sobre el papel, casi vacías.
+Y la máquina las liquida.
+Una moneda, Cosmos, muestra por un momento un precio cercano a cero.
+En Hyperliquid, nada se cayó.
+Su cofundador informó disponibilidad total y cero deuda incobrable.
+Pero por primera vez en más de 2 años,
+el exchange tuvo que cerrar posiciones ganadoras para cubrir a los perdedores.
+Nada fue hackeado. No se robó ninguna clave.
+El exchange se creyó su propio libro de órdenes.
+En 24 horas, se cierran a la fuerza posiciones por más de 19.000 millones de dólares.
+El mayor día de ese tipo registrado, según datos de CoinGlass.
+Unos 1,6 millones de cuentas.
+Horas antes, una cuenta había estado del otro lado.
+¿Y la cuenta del jueves?
+A las 22:32 de esa noche, empieza a retirar.
+9.999.999 dólares.
+Luego otra vez. Y otra. 15 veces en 94 segundos.
+Poco menos de 150 millones de dólares. 1 hora y 42 minutos después de la publicación.
+Las estimaciones de ganancia van de 150 a 200 millones de dólares,
+según quién contara.
+¿Quién era?
+En un día, un investigador on-chain conocido como Eye publicó una supuesta identidad.
+Garrett Jin, exdirectivo de un exchange.
+Jin respondió en público. «El fondo no es mío», escribió. «Es de mis clientes».
+Llamó al short una cobertura parcial.
+Y escribió que su firma no puede predecir cuándo el presidente podría tomar represalias contra
+China.
+Tres días después del primer hilo, Eye escribió que Jin probablemente era solo un testaferro.
+Las fuentes eran anónimas.
+Eso no prueba nada.
+Otros investigadores dudaron del vínculo.
+Y Galaxy Research, la firma que contó los minutos,
+escribió que no tenía forma de probar la historia del insider.
+Un short antes de una mala noticia no es, por sí solo, un delito.
+China había anunciado nuevos controles a la exportación el día anterior.
+La primera publicación sobre aranceles fue pública casi seis horas. Cualquiera podía leerla.
+Binance pagó. Más de 328 millones de dólares a usuarios afectados por los precios rotos.
+También anunció un programa de ayuda de 300 millones y 100 millones en préstamos.
+Y adelantó el arreglo. Del 14 al 11. El día después del desplome.
+Pero en su propio informe, meses después,
+Binance dijo que los dos fallos no causaron el desplome.
+Cerca de tres cuartas partes de las liquidaciones, dijo, llegaron antes de que fallaran los precios.
+Los exchanges rivales lo discuten.
+A la fecha de este video, el debate sigue abierto.
+29 de septiembre de 2026. Casi un año después.
+James Comer, presidente del Comité de Supervisión de la Cámara,
+escribe al cofundador de Hyperliquid.
+Describe un short grande, abierto antes de una decisión arancelaria aún no pública.
+Llama a la operación «sincronizada con precisión con una decisión gubernamental no pública».
+La carta no nombra a ningún trader. No acusa a Hyperliquid de nada.
+Pide registros antes del 13 de octubre.
+A la fecha de este video, no hay respuesta pública.
+En las elecciones de noviembre, el control de la Cámara pasó a los demócratas.
+El comité tendrá nuevo presidente en enero.
+Si alguien seguirá preguntando, no lo sabemos.
+Así que esto es lo que dice el registro.
+80 millones dentro. Un jueves por la tarde.
+150 millones fuera. Un viernes por la noche.
+15 retiros. Cada uno a un solo dólar de 10 millones.
+Y una dirección que sigue sin nombre.
+Si eso cambia, actualizaremos la descripción.
+Soy Thomas Archer. Esto es Siphon Files.
