@@ -185,6 +185,76 @@ def apply(name, quad, build, size, smax=40, dmax=70, clear=None):
     print(name, f"{screen.sum()} px")
 
 
+def red_monitors(name="d12_floor_aftermath"):
+    """Row of small uniform red monitors: each gets a falling price line and a LIQUIDATED tag (auto-detected boxes)."""
+    from scipy import ndimage
+    src = os.path.join(IMG, name + ".jpg"); blank = os.path.join(IMG, name + "_blank.jpg")
+    if not os.path.exists(blank):
+        os.rename(src, blank)
+    base = Image.open(blank).convert("RGB")
+    arr = np.asarray(base, dtype=np.float32)
+    r, g, b = arr[..., 0], arr[..., 1], arr[..., 2]
+    red = (r > 140) & (r - g > 60) & (r - b > 50)
+    red[:200] = False; red[480:] = False
+    lab, n = ndimage.label(ndimage.binary_opening(red, iterations=2))
+    out = arr.copy(); k = 0
+    for i, sl in enumerate(ndimage.find_objects(lab)):
+        ys, xs = sl
+        w, h = xs.stop - xs.start, ys.stop - ys.start
+        if w < 60 or h < 40:
+            continue
+        k += 1
+        reg = arr[ys, xs]; m = (lab[ys, xs] == i + 1)
+        col = np.median(reg[m], axis=0)
+        im = Image.new("RGB", (w, h), tuple(int(c) for c in col)); d = ImageDraw.Draw(im)
+        dark = tuple(int(c * 0.45) for c in col); lite = (255, 225, 215)
+        for gx in range(0, w, max(12, w // 6)):
+            d.line([(gx, 0), (gx, h)], fill=tuple(int(c * 0.85) for c in col))
+        pts, y = [], h * 0.22
+        rng = np.random.default_rng(k)
+        for j in range(9):
+            x = int(w * 0.08 + j * w * 0.84 / 8)
+            y = y + (h * 0.02 if j < 5 else h * 0.12) + rng.uniform(-h * 0.03, h * 0.03)
+            pts.append((x, int(min(y, h * 0.78))))
+        d.line(pts, fill=lite, width=max(2, h // 30))
+        d.rectangle([int(w * .08), int(h * .82), int(w * .62), int(h * .95)], fill=dark)
+        ft = f(max(8, h // 9))
+        d.text((int(w * .1), int(h * .82)), "LIQ", font=ft, fill=lite)
+        im = im.filter(ImageFilter.GaussianBlur(0.8))
+        mm = Image.fromarray((m * 255).astype(np.uint8)).filter(ImageFilter.MinFilter(3)).filter(ImageFilter.GaussianBlur(1.2))
+        mm = np.asarray(mm, dtype=np.float32)[..., None] / 255.0 * 0.85
+        out[ys, xs] = reg * (1 - mm) + np.asarray(im, dtype=np.float32) * mm
+    Image.fromarray(np.clip(out, 0, 255).astype(np.uint8)).save(src, quality=93)
+    print(name, k, "monitors")
+
+
+def notice_sheet(w, h):
+    im = Image.new("RGB", (w, h), (236, 234, 226)); d = ImageDraw.Draw(im)
+    ink = (60, 62, 66); soft = (160, 160, 158)
+    d.text((60, 110), "ANNOUNCEMENT", font=f(54), fill=ink)
+    d.text((60, 190), "6 OCTOBER 2025", font=f(30, False), fill=(150, 80, 40))
+    d.text((60, 245), "Collateral pricing update", font=f(34, False), fill=ink)
+    y = 340
+    for j in range(16):
+        d.rectangle([60, y, 60 + int((w - 120) * (0.55 + 0.45 * ((j * 37) % 10) / 10)), y + 12], fill=soft)
+        y += 44 if j % 5 != 4 else 70
+    d.text((60, h - 70), "ILLUSTRATIVE", font=f(24, False), fill=soft)
+    return im
+
+
+def shade_like_blank(name, quad):
+    """Re-apply the lamp falloff of the original paper on top of the drawn content."""
+    src = os.path.join(IMG, name + ".jpg"); blank = os.path.join(IMG, name + "_blank.jpg")
+    a = np.asarray(Image.open(blank).convert("RGB"), dtype=np.float32)
+    o = np.asarray(Image.open(src).convert("RGB"), dtype=np.float32)
+    poly = Image.new("L", a.shape[1::-1], 0); ImageDraw.Draw(poly).polygon(quad, fill=255)
+    pm = np.asarray(poly) > 0
+    lum = a.mean(axis=2); ref = np.percentile(lum[pm], 95)
+    k = np.clip(lum / ref, 0.3, 1.05)[..., None]
+    k = np.where(pm[..., None], k, 1.0)
+    Image.fromarray(np.clip(o * k, 0, 255).astype(np.uint8)).save(src, quality=93)
+
+
 MULTI = {"c3_trader_back": [
     ([(30, 22), (600, 22), (600, 296), (30, 296)], trade_screen("BTC-PERP · 1H"), (900, 430)),
     ([(680, 22), (1252, 22), (1252, 296), (680, 296)], trade_screen("ORDER BOOK"), (900, 430)),
@@ -224,6 +294,14 @@ def apply_multi(name, screens, smax=70, dmax=230):
 
 
 if __name__ == "__main__":
+    import sys
+    if len(sys.argv) > 1:
+        only = sys.argv[1:]
+        if "d12_floor_aftermath" in only: red_monitors()
+        if "b1_pinned_notice" in only: apply("b1_pinned_notice", [(290,128),(742,222),(808,958),(304,990)], notice_sheet, (900, 1400), smax=60, dmax=120); shade_like_blank("b1_pinned_notice", [(290,128),(742,222),(808,958),(304,990)])
+        sys.exit()
+    red_monitors()
+    apply("b1_pinned_notice", [(290,128),(742,222),(808,958),(304,990)], notice_sheet, (900, 1400), smax=60, dmax=120); shade_like_blank("b1_pinned_notice", [(290,128),(742,222),(808,958),(304,990)])
     for n, args in SCREENS.items():
         if n in MULTI:
             apply_multi(n, MULTI[n])
