@@ -22,6 +22,7 @@
 | 2026-12-02 | **Thomas ziua 2 (10:02):** a10, b8, b9 reușite din cota gratuită, $0 → **7/16**. Randare `ep005-render-3` cu ele în montaj. Ziua 3: 3 dec, 10:04 (c9, d10, d11) |
 | 2026-12-03 | **Thomas ziua 3 (10:05):** c9, d10, d11 reușite din cota gratuită, $0 → **10/16**. Randare `ep005-render-4`. Ziua 4: 4 dec, 10:07 (e7, f7, h5); ziua 5: h7, k6, k7 |
 | 2026-12-04 | **Thomas ziua 4 (10:08):** e7, f7, h5 reușite din cota gratuită, $0 → **13/16**. Randare `ep005-render-5`. Ziua 5: 5 dec, 10:10 (h7, k6, k7) |
+| 2026-12-05 | **Thomas 16/16 (ziua 5, 10:11):** h7, k6, k7 reușite din cota gratuită. Randare completă `ep005-render-6`. Pachet de publicare: `episodes/publish/005-youtube.md` (3 titluri, recomandat „The Hyperliquid Whale Who Shorted Before Trump's Tariff Post”), `005-description.txt` (capitole, STATUS la 28 nov, surse), `005-captions-en.srt` (`scripts/make_captions_ep005.py`), thumbnail-uri A/B/C în `thumbnails/ep005/` (`thumbs-ep005.yml`, Anton); traducerea `episodes/005-twenty-eight-hours.ro.md`; ecranele din `c3_trader_back` desenate (grafice, registru de ordine, poziție SHORT, ILLUSTRATIVE). Rămân: subtitrări în 14 limbi, ASR pe mixul final, capitolele verificate pe randarea finală, alegerea titlului/thumbnail-ului de proprietar |
 ---
 
 Acesta e fișierul de context al proiectului. Orice sesiune Claude care deschide repo-ul îl citește primul.
