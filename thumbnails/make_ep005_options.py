@@ -77,7 +77,7 @@ def save(im, name):
 
 def main():
     # A: the counting machine showing 9,999,999 (the 15 withdrawals), picture set to the right
-    im = inset("e2_counting_machine", 330, 80, gain=1.35)
+    im = inset("e2_counting_machine", 470, 110, scale=0.75, gain=1.35)
     text_block(im, 50, 40, [("HYPERLIQUID", 120, COP, 0), ("$150M OUT.", 175, WHITE, 140), ("15 \u00d7 $9,999,999", 92, RED, 345)])
     save(im, "ep005_thumb_A_150m_out_15x.jpg")
     # B: the blank nameplate (no name on the account)
@@ -89,8 +89,8 @@ def main():
     # C: the trader from behind, screens falling
     im = base("c3_trader_back", gain=1.25, sat=1.1)
     im = side_shade(im, "left", 0.9, 0.6)
-    text_block(im, 50, 70, [("HYPERLIQUID", 110, COP, 0), ("SHORTED", 175, WHITE, 125), ("28 HOURS", 175, WHITE, 310),
-                            ("BEFORE.", 130, RED, 495)])
+    text_block(im, 50, 40, [("HYPERLIQUID", 110, COP, 0), ("SHORTED", 165, WHITE, 125), ("28 HOURS", 165, WHITE, 300),
+                            ("BEFORE.", 125, RED, 480)])
     save(im, "ep005_thumb_C_shorted_28h_before.jpg")
 
 
