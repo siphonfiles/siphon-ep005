@@ -92,6 +92,12 @@ def main():
     text_block(im, 50, 40, [("HYPERLIQUID", 110, COP, 0), ("SHORTED", 165, WHITE, 125), ("28 HOURS", 165, WHITE, 300),
                             ("BEFORE.", 125, RED, 480)])
     save(im, "ep005_thumb_C_shorted_28h_before.jpg")
+    # D (5 Dec, owner: the thumbnail must say it is crypto): C with BITCOIN instead of the exchange name
+    im = base("c3_trader_back", gain=1.25, sat=1.1)
+    im = side_shade(im, "left", 0.9, 0.6)
+    text_block(im, 50, 40, [("BITCOIN", 110, COP, 0), ("SHORTED", 165, WHITE, 125), ("28 HOURS", 165, WHITE, 300),
+                            ("BEFORE.", 125, RED, 480)])
+    save(im, "ep005_thumb_D_bitcoin_shorted.jpg")
 
 
 if __name__ == "__main__":
