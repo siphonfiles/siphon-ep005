@@ -12,9 +12,11 @@ Video: Release `ep005-render-N` from `render-ep005.yml` (scale 1 = 1080p + 720p 
 | Captions in 14 languages | `episodes/publish/captions005/005-captions-<lang>.srt` (ro, es, pt-BR, de, fr, it, pl, tr, ru, id, vi, hi, ja, ko; built and checked with `scripts/build_captions_ep005.py`) |
 
 ## Title options (the owner chooses; simple, case name in the title, no "Inside…")
-1. **The Hyperliquid Whale Who Shorted Before Trump's Tariff Post** (recommended: "Hyperliquid whale" is what people search for the case; every word is a recorded fact)
+1. **Who Bet $1.1 Billion on the October 10th Crypto Crash?** (recommended after the YouTube check on 5 Dec: the videos with views on this case use "October 10th", "crypto crash", "$19B"; "Hyperliquid whale" searches return almost nothing on the case)
 2. $19 Billion Wiped Out. One Account Was Ready.
-3. Who Bet $1.1 Billion Against the October 10 Crash?
+3. The Hyperliquid Whale Who Shorted Before Trump's Tariff Post
+
+YouTube check (5 Dec 2026): Coin Bureau "19B Crypto Crash: Who Is Behind This?" 262k; Upper Echelon "The Crypto Flash Crash - Insane Corruption" 229k; Paul Barron "October 10th Crash Anniversary" 89k; Tyler S "...bitcoin broke on October 10th" 17k. Searches for "hyperliquid whale trump" and "hyperliquid whale insider short": nothing over 2.4k views about this case (top hit is Bloomberg on another Trump/Hyperliquid topic). Wording fix: "on the crash", not "against the crash" (the account bet the price would fall).
 
 Editorial check on the titles: none states insider trading or names anyone. "Before" is a recorded time (deposit 28 h before the 20:50 post, Bitcoin short finished at 20:49 per Galaxy Research).
 
